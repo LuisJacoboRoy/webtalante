@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>/admin — Café Talante</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#0d0b09;color:#f2e8d5;font-family:Georgia,serif;line-height:1.6}
+  .wrap{width:92%;max-width:28rem;margin:4rem auto}
+  input,button{width:100%;padding:.7rem;margin:.4rem 0;font:inherit}
+  button{background:#f2e8d5;color:#0d0b09;border:0;cursor:pointer}
+  .nota{font-size:.9rem;opacity:.85}
+  #gate-error{color:#ff9a8a;display:none}
+</style>
+</head>
+<body>
+<div class="wrap" id="gate">
+  <h1>/admin — Café Talante</h1>
+  <p>Acceso del propietario para publicar, editar, eliminar y despublicar notas y eventos del blog.</p>
+  <form id="gate-form">
+    <label>Usuario<br><input name="usuario" autocomplete="username" required></label>
+    <label>Contraseña<br><input name="clave" type="password" autocomplete="current-password" required></label>
+    <p id="gate-error">Usuario o contraseña incorrectos.</p>
+    <button type="submit">Entrar</button>
+  </form>
+  <p class="nota">Después de esta pantalla, Decap CMS pide el login de GitHub del propietario.
+  Solo una cuenta de GitHub con acceso al repo puede guardar cambios: cada guardado es un commit
+  en el repo y GitHub Pages republica el sitio. La primera pantalla es solo un filtro inicial;
+  la protección real es el login de GitHub (ver admin/README.md).</p>
+  <p class="nota"><a href="https://cafetalante.com/blog/">← Volver al blog</a></p>
+</div>
+<div id="cms" style="display:none"></div>
+<script src="gate.js"></script>
+<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</body>
+</html>
