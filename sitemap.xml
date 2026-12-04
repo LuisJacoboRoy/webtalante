@@ -1,30 +1,210 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-    <url>
-        <loc>Https://www.cafetalante.com/articles/article-1.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/articles/article-2.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/articles/article-3.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/articles/article-4.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/articles/componente.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/contacto.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/legal.html</loc>
-    </url>
-    <url>
-        <loc>Https://www.cafetalante.com/store.html</loc>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://cafetalante.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/isotipo.png</image:loc>
+      <image:caption>Logotipo original de Café Talante: planta de café con mariposa, en rojo coral.</image:caption>
+      <image:title>Logotipo Café Talante</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/store.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/sn.jpg</image:loc>
+      <image:caption>Bolsa de café Sierra Norte Juárez de Café Talante, proceso lavado.</image:caption>
+      <image:title>Bolsa Sierra Norte Juárez</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/108128678_144077003993825_4943864192783728386_n.jpg</image:loc>
+      <image:caption>Ilustración botánica oficial del café Sierra Norte Mixe de Café Talante.</image:caption>
+      <image:title>Ilustración Sierra Norte Mixe</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/producto%20(4).jpg</image:loc>
+      <image:caption>Bolsa de café Sierra Mazateca de Café Talante, proceso lavado.</image:caption>
+      <image:title>Bolsa Sierra Mazateca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/467948152_18049729976296805_6019718616916194805_n.jpg</image:loc>
+      <image:caption>Bolsa de café Sierra Sur Pluma de Café Talante, proceso lavado.</image:caption>
+      <image:title>Bolsa Sierra Sur Pluma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/Cafe-Talante-Banner_Lo-Mejor-del-Cafe.jpg</image:loc>
+      <image:caption>Banner oficial de la revista Lo Mejor del Café, disponible en Café Talante.</image:caption>
+      <image:title>Revista Lo Mejor del Café</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/sierranorteproducto.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/sn.jpg</image:loc>
+      <image:caption>Bolsa de café Sierra Norte Juárez de Café Talante, proceso lavado.</image:caption>
+      <image:title>Bolsa Sierra Norte Juárez</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/sobre.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/cafeprincipal/background.jpg</image:loc>
+      <image:caption>Fondo de la sección Historia / Sobre de Café Talante.</image:caption>
+      <image:title>Fondo Historia Café Talante</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg</image:loc>
+      <image:caption>Taza de café de Café Talante.</image:caption>
+      <image:title>Taza de café Café Talante</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/blog/cafe-talante-productoras-san-juan-juquila-vijanos.png</image:loc>
+      <image:caption>Productoras de Café Talante en San Juan Juquila Vijanos, Sierra Norte, Oaxaca.</image:caption>
+      <image:title>Productoras San Juan Juquila Vijanos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/contacto.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/contact-bg.jpg</image:loc>
+      <image:caption>Fondo de la página de Contacto de Café Talante, local en Oaxaca.</image:caption>
+      <image:title>Fondo Contacto Café Talante</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/local/local%20comercial%20(1).webp</image:loc>
+      <image:caption>Local comercial de Café Talante en Oaxaca de Juárez, vista 1.</image:caption>
+      <image:title>Local Café Talante, vista 1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/local/local%20comercial%20(2).webp</image:loc>
+      <image:caption>Local comercial de Café Talante en Oaxaca de Juárez, vista 2.</image:caption>
+      <image:title>Local Café Talante, vista 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/legal.html</loc>
+    <lastmod>2025-06-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/isotipo.png</image:loc>
+      <image:caption>Logotipo original de Café Talante: planta de café con mariposa, en rojo coral.</image:caption>
+      <image:title>Logotipo Café Talante</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/2026-12-03-bebidas-cafe-helado-frappe.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/sn.jpg</image:loc>
+      <image:caption>Bolsa de café Sierra Norte Juárez de Café Talante, proceso lavado.</image:caption>
+      <image:title>Bolsa Sierra Norte Juárez</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/2026-11-21-barra-movil-fiestas.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/local/local%20comercial%20(2).webp</image:loc>
+      <image:caption>Local comercial de Café Talante en Oaxaca de Juárez, vista 2.</image:caption>
+      <image:title>Local Café Talante, vista 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/2026-11-17-barra-movil-eventos-video.html</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/local/local%20comercial%20(1).webp</image:loc>
+      <image:caption>Local comercial de Café Talante en Oaxaca de Juárez, vista 1.</image:caption>
+      <image:title>Local Café Talante, vista 1</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/2026-11-09-creadores-cafe-talante.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/img/467948152_18049729976296805_6019718616916194805_n.jpg</image:loc>
+      <image:caption>Bolsa de café Sierra Sur Pluma de Café Talante, proceso lavado.</image:caption>
+      <image:title>Bolsa Sierra Sur Pluma</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/2026-11-05-cata-pam-garcia.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg</image:loc>
+      <image:caption>Taza de café de Café Talante.</image:caption>
+      <image:title>Taza de café Café Talante</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/2026-11-03-cata-dia-de-muertos.html</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/images/local/local%20comercial%20(1).webp</image:loc>
+      <image:caption>Local comercial de Café Talante en Oaxaca de Juárez, vista 1.</image:caption>
+      <image:title>Local Café Talante, vista 1</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/productores.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/blog/cafe-talante-productoras-san-juan-juquila-vijanos.png</image:loc>
+      <image:caption>Productoras de Café Talante en San Juan Juquila Vijanos, Sierra Norte, Oaxaca.</image:caption>
+      <image:title>Productoras San Juan Juquila Vijanos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/blog/team.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png</image:loc>
+      <image:caption>Claudia Jiménez Becerril, directora y fundadora de Café Talante, catando café.</image:caption>
+      <image:title>Claudia Jiménez Becerril catando café</image:title>
+    </image:image>
+  </url>
 </urlset>
