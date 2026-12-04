@@ -24,7 +24,18 @@ figcaption{font-size:.9rem;opacity:.85;text-shadow:0 1px 6px #000}
 time{opacity:.85}footer{border-top:1px solid #3a3128;padding:1.5rem 0;font-size:.9rem}
 .fuente{background:#14100d;border-left:3px solid #c9a86a;padding:1rem;margin:1.5rem 0}
 img{max-width:100%}
+.social{margin:2rem 0;padding:1.25rem;background:#1a1512;border:1px solid #3a3128}
+.social h2{margin-top:0}
+.social .btns{display:flex;gap:.6rem;flex-wrap:wrap;margin:.75rem 0}
+.btn-social{display:inline-block;background:#f2e8d5;color:#0d0b09;border:1px solid #c9a86a;padding:.5rem .9rem;text-decoration:none;font-family:Georgia,'Times New Roman',serif;cursor:pointer;font-size:1rem}
+.btn-social:hover{background:#c9a86a}
+.btn-social.ig{background:#0d0b09;color:#f2e8d5}
+.fb-like,.fb-send,.fb-post,.fb-comments{margin:.75rem 0;max-width:100%;overflow:hidden}
+.comentarios{margin:2rem 0;padding:1.25rem;background:#14100d;border:1px solid #3a3128}
+.comentarios h2{margin-top:0}
+.nota-sdk{font-size:.9rem;opacity:.85}
 @media(max-width:640px){.wrap{width:94%}}
+@media print{header,footer,.social,.comentarios,nav{display:none!important}body{background:#fff;color:#000}.wrap{width:100%;max-width:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -37,10 +48,11 @@ img{max-width:100%}
       ],
       "@id": "https://cafetalante.com/#organizacion",
       "name": "Café Talante",
+      "alternateName": "Café Talante®",
       "url": "https://cafetalante.com/",
-      "logo": "https://cafetalante.com/assets/img/isotipo.png",
+      "logo": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png",
       "image": {
-        "@id": "https://cafetalante.com/assets/img/isotipo.png#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png#imagen"
       },
       "telephone": "+52 951 409 9288",
       "email": "contacto@cafetalante.com",
@@ -89,7 +101,7 @@ img{max-width:100%}
       },
       "brand": {
         "@type": "Brand",
-        "name": "Café Talante"
+        "name": "Café Talante®"
       }
     },
     {
@@ -103,7 +115,7 @@ img{max-width:100%}
         "@id": "https://cafetalante.com/blog/#blog"
       },
       "primaryImageOfPage": {
-        "@id": "https://cafetalante.com/images/local/local%20comercial%20(1).webp#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-local-comercial-1.webp#imagen"
       }
     },
     {
@@ -133,7 +145,7 @@ img{max-width:100%}
       },
       "keywords": "barra móvil de café, carajillos, eventos oaxaca, bodas",
       "image": {
-        "@id": "https://cafetalante.com/images/local/local%20comercial%20(1).webp#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-local-comercial-1.webp#imagen"
       }
     },
     {
@@ -161,8 +173,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/images/local/local%20comercial%20(1).webp#imagen",
-      "contentUrl": "https://cafetalante.com/images/local/local%20comercial%20(1).webp",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-local-comercial-1.webp#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-local-comercial-1.webp",
       "caption": "Local comercial de Café Talante en Oaxaca de Juárez, vista 1.",
       "width": 680,
       "height": 510,
@@ -171,8 +183,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/img/isotipo.png#imagen",
-      "contentUrl": "https://cafetalante.com/assets/img/isotipo.png",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png",
       "caption": "Logotipo original de Café Talante: planta de café con mariposa, en rojo coral.",
       "width": 256,
       "height": 300,
@@ -213,28 +225,49 @@ img{max-width:100%}
       "description": "La barra móvil de Café Talante prepara cafés y carajillos para acompañar festejos y convertirlos en experiencias inolvidables, con el aroma y el sabor del café oaxaqueño.",
       "uploadDate": "2026-11-17",
       "embedUrl": "https://facebook.com/reel/4217254551908339/",
-      "thumbnailUrl": "https://cafetalante.com/images/local/local%20comercial%20(1).webp"
+      "thumbnailUrl": "https://cafetalante.com/assets/blog/cafe-talante-local-comercial-1.webp"
     }
   ]
 }
 </script>
 </head>
 <body>
-<header><div class="wrap"><img src="../assets/img/isotipo.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
+<div id="fb-root"></div><script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v21.0"></script>
+<header><div class="wrap"><img src="../assets/blog/cafe-talante-logotipo-original.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante®</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
 <main class="wrap">
 <p><a href="index.html">← Blog</a> · Evento</p>
 <h1>Haz que tu evento tenga un sabor especial con la barra móvil de Café Talante (video)</h1>
 <p><time datetime="2026-11-17T08:55:00-06:00">2026-11-17</time> · Autor: Café Talante · Fecha original de publicación conservada</p>
 <p><span class="tag">barra móvil de café</span><span class="tag">carajillos</span><span class="tag">eventos oaxaca</span><span class="tag">bodas</span></p>
-<figure><img src="../images/local/local%20comercial%20(1).webp" alt="Haz que tu evento tenga un sabor especial con la barra móvil de Café Talante (video)">
+<figure><img src="../assets/blog/cafe-talante-local-comercial-1.webp" alt="Haz que tu evento tenga un sabor especial con la barra móvil de Café Talante (video)">
 <figcaption>Imagen relacionada: el local de Café Talante. El video original de la barra móvil está en el reel de Facebook enlazado abajo.</figcaption></figure>
 <p>La barra móvil de Café Talante prepara cafés y carajillos para acompañar festejos y convertirlos en experiencias inolvidables, llevando el aroma y el sabor del café oaxaqueño hasta la celebración.</p><p>Es el contenido con más tracción de Café Talante en los últimos 90 días: 596 vistas y 33 interacciones. Reserva la barra para tu próximo evento por mensaje o por WhatsApp al +52 951 409 9288.</p><p>El video original está publicado como reel en la página de Facebook de Café Talante y se puede ver embebido en esta nota.</p>
 <p><a href="https://facebook.com/reel/4217254551908339/">Ver el video original en Facebook (reel): Barra móvil de Café Talante en eventos</a></p>
 <div class="fuente"><strong>Fuente original:</strong> Página de Facebook Café Talante — publicación del 2026-11-17.<br>
 <a href="https://facebook.com/reel/4217254551908339/">Ver la publicación original en Facebook</a><br>
 Estado de la imagen: video-reel-embed. Nombre sugerido para la foto original: cafe-talante-barra-movil-video-2026-11-17.jpg.</div>
+<section class="social" aria-label="Compartir esta nota">
+<h2>Comparte esta nota</h2>
+<div class="fb-like" data-href="https://cafetalante.com/blog/2026-11-17-barra-movil-eventos-video.html" data-width="" data-layout="standard" data-action="like" data-size="large" data-share="true"></div>
+<div class="fb-send" data-href="https://cafetalante.com/blog/2026-11-17-barra-movil-eventos-video.html"></div>
+<div class="btns">
+<a class="btn-social" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcafetalante.com%2Fblog%2F2026-11-17-barra-movil-eventos-video.html" target="_blank" rel="noopener">Compartir en Facebook</a>
+<a class="btn-social" href="https://facebook.com/reel/4217254551908339/" target="_blank" rel="noopener">Enviar en Facebook (ver el post original)</a>
+<a class="btn-social ig" href="https://www.instagram.com/cafetalante/" target="_blank" rel="noopener">Ver en Instagram · @cafetalante</a>
+<button class="btn-social" type="button" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){})}else{navigator.clipboard.writeText(location.href);this.textContent='Enlace copiado'}">Compartir / copiar enlace</button>
+<button class="btn-social" type="button" onclick="window.print()">Imprimir</button>
+</div>
+<p class="nota-sdk">Instagram no permite dar Like ni compartir una nota web desde su botón: por eso aquí enlaza al perfil de Café Talante y al compartir nativo del navegador. El botón de Facebook requiere estar logueado en Facebook para dar Like o comentar.</p>
+</section>
+<section class="comentarios" aria-label="Comentarios de la publicación original">
+<h2>Comentarios</h2>
+<p>Comentarios de la publicación original en Facebook. Para comentar, inicia sesión en Facebook.</p>
+
+<div class="fb-comments" data-href="https://facebook.com/reel/4217254551908339/" data-width="100%" data-numposts="5"></div>
+<p class="nota-sdk">Si el cuadro de arriba no carga, es porque Facebook bloqueó el SDK en tu navegador o la publicación no es pública. Los comentarios se pueden ver y escribir también en <a href="https://facebook.com/reel/4217254551908339/">la publicación original en Facebook</a>.</p>
+</section>
 <p><a href="index.html">← Todas las notas del blog</a></p>
 </main>
-<footer><div class="wrap"><p>Café Talante — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
+<footer><div class="wrap"><p>Café Talante® — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
 </body>
 </html>
