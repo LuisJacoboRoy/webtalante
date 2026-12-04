@@ -1,0 +1,51 @@
+# Despliegue a GitHub Pages con inyección de secretos del /admin.
+# - Los secretos BLOG_ADMIN_USER y BLOG_ADMIN_PASS_SHA256 (hash SHA-256, nunca
+#   la contraseña) se inyectan SOLO en el artefacto publicado, no quedan en el repo.
+# - Requiere: Settings → Pages → Build and deployment → Source: GitHub Actions.
+# - Si Pages despliega directo desde la rama, este workflow no corre y la
+#   pantalla inicial del /admin se salta sola (queda solo el login de GitHub).
+name: Deploy Café Talante a GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Inyectar secretos del /admin (solo en el artefacto publicado)
+        env:
+          BLOG_ADMIN_USER: ${{ secrets.BLOG_ADMIN_USER }}
+          BLOG_ADMIN_PASS_SHA256: ${{ secrets.BLOG_ADMIN_PASS_SHA256 }}
+        run: |
+          if [ -n "$BLOG_ADMIN_USER" ] && [ -n "$BLOG_ADMIN_PASS_SHA256" ]; then
+            sed -i "s/__ADMIN_USER__/${BLOG_ADMIN_USER}/g; s/__ADMIN_PASS_SHA256__/${BLOG_ADMIN_PASS_SHA256}/g" admin/gate.js
+            echo "Secretos del /admin inyectados."
+          else
+            echo "Sin secretos BLOG_ADMIN_USER/BLOG_ADMIN_PASS_SHA256: la pantalla inicial se saltará y quedará solo el login de GitHub."
+          fi
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
