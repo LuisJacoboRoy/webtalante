@@ -24,7 +24,18 @@ figcaption{font-size:.9rem;opacity:.85;text-shadow:0 1px 6px #000}
 time{opacity:.85}footer{border-top:1px solid #3a3128;padding:1.5rem 0;font-size:.9rem}
 .fuente{background:#14100d;border-left:3px solid #c9a86a;padding:1rem;margin:1.5rem 0}
 img{max-width:100%}
+.social{margin:2rem 0;padding:1.25rem;background:#1a1512;border:1px solid #3a3128}
+.social h2{margin-top:0}
+.social .btns{display:flex;gap:.6rem;flex-wrap:wrap;margin:.75rem 0}
+.btn-social{display:inline-block;background:#f2e8d5;color:#0d0b09;border:1px solid #c9a86a;padding:.5rem .9rem;text-decoration:none;font-family:Georgia,'Times New Roman',serif;cursor:pointer;font-size:1rem}
+.btn-social:hover{background:#c9a86a}
+.btn-social.ig{background:#0d0b09;color:#f2e8d5}
+.fb-like,.fb-send,.fb-post,.fb-comments{margin:.75rem 0;max-width:100%;overflow:hidden}
+.comentarios{margin:2rem 0;padding:1.25rem;background:#14100d;border:1px solid #3a3128}
+.comentarios h2{margin-top:0}
+.nota-sdk{font-size:.9rem;opacity:.85}
 @media(max-width:640px){.wrap{width:94%}}
+@media print{header,footer,.social,.comentarios,nav{display:none!important}body{background:#fff;color:#000}.wrap{width:100%;max-width:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -37,10 +48,11 @@ img{max-width:100%}
       ],
       "@id": "https://cafetalante.com/#organizacion",
       "name": "Café Talante",
+      "alternateName": "Café Talante®",
       "url": "https://cafetalante.com/",
-      "logo": "https://cafetalante.com/assets/img/isotipo.png",
+      "logo": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png",
       "image": {
-        "@id": "https://cafetalante.com/assets/img/isotipo.png#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png#imagen"
       },
       "telephone": "+52 951 409 9288",
       "email": "contacto@cafetalante.com",
@@ -89,7 +101,7 @@ img{max-width:100%}
       },
       "brand": {
         "@type": "Brand",
-        "name": "Café Talante"
+        "name": "Café Talante®"
       }
     },
     {
@@ -103,7 +115,7 @@ img{max-width:100%}
         "@id": "https://cafetalante.com/blog/#blog"
       },
       "primaryImageOfPage": {
-        "@id": "https://cafetalante.com/assets/img/467948152_18049729976296805_6019718616916194805_n.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-sierra-sur-pluma-bolsa.jpg#imagen"
       }
     },
     {
@@ -133,7 +145,7 @@ img{max-width:100%}
       },
       "keywords": "creadores café talante, clau becerril, lopez vic, café oaxaqueño, mujeres y hombres del café",
       "image": {
-        "@id": "https://cafetalante.com/assets/img/467948152_18049729976296805_6019718616916194805_n.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-sierra-sur-pluma-bolsa.jpg#imagen"
       }
     },
     {
@@ -161,8 +173,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/img/467948152_18049729976296805_6019718616916194805_n.jpg#imagen",
-      "contentUrl": "https://cafetalante.com/assets/img/467948152_18049729976296805_6019718616916194805_n.jpg",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-sierra-sur-pluma-bolsa.jpg#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-sierra-sur-pluma-bolsa.jpg",
       "caption": "Bolsa de café Sierra Sur Pluma de Café Talante, proceso lavado.",
       "width": 1440,
       "height": 1800,
@@ -170,8 +182,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/img/isotipo.png#imagen",
-      "contentUrl": "https://cafetalante.com/assets/img/isotipo.png",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png",
       "caption": "Logotipo original de Café Talante: planta de café con mariposa, en rojo coral.",
       "width": 256,
       "height": 300,
@@ -262,21 +274,42 @@ img{max-width:100%}
 </script>
 </head>
 <body>
-<header><div class="wrap"><img src="../assets/img/isotipo.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
+<div id="fb-root"></div><script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v21.0"></script>
+<header><div class="wrap"><img src="../assets/blog/cafe-talante-logotipo-original.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante®</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
 <main class="wrap">
 <p><a href="index.html">← Blog</a> · Entrevista</p>
 <h1>¿Ya conoces a los Talante? Clau J. Becerril y Lopez Vic, creadores de Café Talante</h1>
 <p><time datetime="2026-11-09T16:57:00-06:00">2026-11-09</time> · Autor: Café Talante · Fecha original de publicación conservada</p>
 <p><span class="tag">creadores café talante</span><span class="tag">clau becerril</span><span class="tag">lopez vic</span><span class="tag">café oaxaqueño</span><span class="tag">mujeres y hombres del café</span></p>
-<figure><img src="../assets/img/467948152_18049729976296805_6019718616916194805_n.jpg" alt="¿Ya conoces a los Talante? Clau J. Becerril y Lopez Vic, creadores de Café Talante">
+<figure><img src="../assets/blog/cafe-talante-sierra-sur-pluma-bolsa.jpg" alt="¿Ya conoces a los Talante? Clau J. Becerril y Lopez Vic, creadores de Café Talante">
 <figcaption>Imagen relacionada: bolsa de café Sierra Sur Pluma de Café Talante. La foto original de los creadores está en la publicación de Facebook enlazada abajo.</figcaption></figure>
 <p>Café Talante no nació solo como una tienda de café. Nació como un proyecto interesado e involucrado con el café oaxaqueño, con las manos que lo cultivan y con las comunidades que lo hacen posible.</p><p>Clau J. Becerril y Lopez Vic son los creadores detrás de la marca. Su trabajo con el campo cafetalero transformó a Café Talante en un proyecto que acompaña a las productoras, busca los perfiles más únicos de Oaxaca y los lleva a la taza.</p><p>Esta es la nota con más vistas de las publicadas por Café Talante en los últimos 90 días: 1,858 vistas, 39 interacciones y 3 veces compartida. La conversación que abrió sigue viva en la página de Facebook del negocio.</p>
 
 <div class="fuente"><strong>Fuente original:</strong> Página de Facebook Café Talante — publicación del 2026-11-09.<br>
 <a href="https://facebook.com/100063651457176/posts/pfbid02MEUECU7re87CLvZ6RxEWupW4hgLopmHgu7CozMHmfZBos1ej6TbrCLAHXf6egmWnl/">Ver la publicación original en Facebook</a><br>
 Estado de la imagen: pendiente-descargar-desde-facebook. Nombre sugerido para la foto original: cafe-talante-creadores-2026-11-09.jpg.</div>
+<section class="social" aria-label="Compartir esta nota">
+<h2>Comparte esta nota</h2>
+<div class="fb-like" data-href="https://cafetalante.com/blog/2026-11-09-creadores-cafe-talante.html" data-width="" data-layout="standard" data-action="like" data-size="large" data-share="true"></div>
+<div class="fb-send" data-href="https://cafetalante.com/blog/2026-11-09-creadores-cafe-talante.html"></div>
+<div class="btns">
+<a class="btn-social" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcafetalante.com%2Fblog%2F2026-11-09-creadores-cafe-talante.html" target="_blank" rel="noopener">Compartir en Facebook</a>
+<a class="btn-social" href="https://facebook.com/100063651457176/posts/pfbid02MEUECU7re87CLvZ6RxEWupW4hgLopmHgu7CozMHmfZBos1ej6TbrCLAHXf6egmWnl/" target="_blank" rel="noopener">Enviar en Facebook (ver el post original)</a>
+<a class="btn-social ig" href="https://www.instagram.com/cafetalante/" target="_blank" rel="noopener">Ver en Instagram · @cafetalante</a>
+<button class="btn-social" type="button" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){})}else{navigator.clipboard.writeText(location.href);this.textContent='Enlace copiado'}">Compartir / copiar enlace</button>
+<button class="btn-social" type="button" onclick="window.print()">Imprimir</button>
+</div>
+<p class="nota-sdk">Instagram no permite dar Like ni compartir una nota web desde su botón: por eso aquí enlaza al perfil de Café Talante y al compartir nativo del navegador. El botón de Facebook requiere estar logueado en Facebook para dar Like o comentar.</p>
+</section>
+<section class="comentarios" aria-label="Comentarios de la publicación original">
+<h2>Comentarios</h2>
+<p>Comentarios de la publicación original en Facebook. Para comentar, inicia sesión en Facebook.</p>
+<h3>Publicación original en Facebook</h3><div class="fb-post" data-href="https://facebook.com/100063651457176/posts/pfbid02MEUECU7re87CLvZ6RxEWupW4hgLopmHgu7CozMHmfZBos1ej6TbrCLAHXf6egmWnl/" data-width="100%" data-show-text="true"></div>
+<div class="fb-comments" data-href="https://facebook.com/100063651457176/posts/pfbid02MEUECU7re87CLvZ6RxEWupW4hgLopmHgu7CozMHmfZBos1ej6TbrCLAHXf6egmWnl/" data-width="100%" data-numposts="5"></div>
+<p class="nota-sdk">Si el cuadro de arriba no carga, es porque Facebook bloqueó el SDK en tu navegador o la publicación no es pública. Los comentarios se pueden ver y escribir también en <a href="https://facebook.com/100063651457176/posts/pfbid02MEUECU7re87CLvZ6RxEWupW4hgLopmHgu7CozMHmfZBos1ej6TbrCLAHXf6egmWnl/">la publicación original en Facebook</a>.</p>
+</section>
 <p><a href="index.html">← Todas las notas del blog</a></p>
 </main>
-<footer><div class="wrap"><p>Café Talante — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
+<footer><div class="wrap"><p>Café Talante® — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
 </body>
 </html>
