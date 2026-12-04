@@ -24,7 +24,18 @@ figcaption{font-size:.9rem;opacity:.85;text-shadow:0 1px 6px #000}
 time{opacity:.85}footer{border-top:1px solid #3a3128;padding:1.5rem 0;font-size:.9rem}
 .fuente{background:#14100d;border-left:3px solid #c9a86a;padding:1rem;margin:1.5rem 0}
 img{max-width:100%}
+.social{margin:2rem 0;padding:1.25rem;background:#1a1512;border:1px solid #3a3128}
+.social h2{margin-top:0}
+.social .btns{display:flex;gap:.6rem;flex-wrap:wrap;margin:.75rem 0}
+.btn-social{display:inline-block;background:#f2e8d5;color:#0d0b09;border:1px solid #c9a86a;padding:.5rem .9rem;text-decoration:none;font-family:Georgia,'Times New Roman',serif;cursor:pointer;font-size:1rem}
+.btn-social:hover{background:#c9a86a}
+.btn-social.ig{background:#0d0b09;color:#f2e8d5}
+.fb-like,.fb-send,.fb-post,.fb-comments{margin:.75rem 0;max-width:100%;overflow:hidden}
+.comentarios{margin:2rem 0;padding:1.25rem;background:#14100d;border:1px solid #3a3128}
+.comentarios h2{margin-top:0}
+.nota-sdk{font-size:.9rem;opacity:.85}
 @media(max-width:640px){.wrap{width:94%}}
+@media print{header,footer,.social,.comentarios,nav{display:none!important}body{background:#fff;color:#000}.wrap{width:100%;max-width:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -37,10 +48,11 @@ img{max-width:100%}
       ],
       "@id": "https://cafetalante.com/#organizacion",
       "name": "Café Talante",
+      "alternateName": "Café Talante®",
       "url": "https://cafetalante.com/",
-      "logo": "https://cafetalante.com/assets/img/isotipo.png",
+      "logo": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png",
       "image": {
-        "@id": "https://cafetalante.com/assets/img/isotipo.png#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png#imagen"
       },
       "telephone": "+52 951 409 9288",
       "email": "contacto@cafetalante.com",
@@ -89,7 +101,7 @@ img{max-width:100%}
       },
       "brand": {
         "@type": "Brand",
-        "name": "Café Talante"
+        "name": "Café Talante®"
       }
     },
     {
@@ -103,7 +115,7 @@ img{max-width:100%}
         "@id": "https://cafetalante.com/blog/#blog"
       },
       "primaryImageOfPage": {
-        "@id": "https://cafetalante.com/assets/img/sn.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-sierra-norte-juarez-bolsa.jpg#imagen"
       }
     },
     {
@@ -133,7 +145,7 @@ img{max-width:100%}
       },
       "keywords": "café helado, frappé, café con cítricos, para tomar café, café oaxaqueño",
       "image": {
-        "@id": "https://cafetalante.com/assets/img/sn.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-sierra-norte-juarez-bolsa.jpg#imagen"
       }
     },
     {
@@ -161,8 +173,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/img/sn.jpg#imagen",
-      "contentUrl": "https://cafetalante.com/assets/img/sn.jpg",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-sierra-norte-juarez-bolsa.jpg#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-sierra-norte-juarez-bolsa.jpg",
       "caption": "Bolsa de café Sierra Norte Juárez de Café Talante, proceso lavado.",
       "width": 1440,
       "height": 1800,
@@ -170,8 +182,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/img/isotipo.png#imagen",
-      "contentUrl": "https://cafetalante.com/assets/img/isotipo.png",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-logotipo-original.png",
       "caption": "Logotipo original de Café Talante: planta de café con mariposa, en rojo coral.",
       "width": 256,
       "height": 300,
@@ -182,21 +194,42 @@ img{max-width:100%}
 </script>
 </head>
 <body>
-<header><div class="wrap"><img src="../assets/img/isotipo.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
+<div id="fb-root"></div><script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v21.0"></script>
+<header><div class="wrap"><img src="../assets/blog/cafe-talante-logotipo-original.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante®</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
 <main class="wrap">
 <p><a href="index.html">← Blog</a> · Nota</p>
 <h1>Para tomar café en Café Talante: café helado, frappé y café con cítricos</h1>
 <p><time datetime="2026-12-03T19:22:00-06:00">2026-12-03</time> · Autor: Café Talante · Fecha original de publicación conservada</p>
 <p><span class="tag">café helado</span><span class="tag">frappé</span><span class="tag">café con cítricos</span><span class="tag">para tomar café</span><span class="tag">café oaxaqueño</span></p>
-<figure><img src="../assets/img/sn.jpg" alt="Para tomar café en Café Talante: café helado, frappé y café con cítricos">
+<figure><img src="../assets/blog/cafe-talante-sierra-norte-juarez-bolsa.jpg" alt="Para tomar café en Café Talante: café helado, frappé y café con cítricos">
 <figcaption>Imagen relacionada: bolsa de café Sierra Norte Juárez. La foto original de las bebidas está en la publicación de Facebook enlazada abajo.</figcaption></figure>
 <p>Disfrutar una taza de café cerca, el primer sorbo que despierta. Elegir café de Oaxaca —o de otras regiones de México— apoya a las personas que lo hacen posible: manos que siembran, cuidan las plantas y cosechan.</p><p>En el local de Café Talante se disfruta cada sorbo, dándole su lugar a cada grano y a quienes lo cultivaron.</p><p>Las bebidas frías de la casa: café helado con leche, frappé con crema y chocolate, y café con cítricos, junto a las bolsas Sierra Sur y Sierra Norte para llevar a casa.</p>
 
 <div class="fuente"><strong>Fuente original:</strong> Página de Facebook Café Talante — publicación del 2026-12-03.<br>
 <a href="https://facebook.com/100063651457176/posts/pfbid0GsKctfuLGcRbJ7oHp7JWmyFwVEE5PvN4GT1EZFbzGYGjWifMubbNoV3kKKWxoQMwl/">Ver la publicación original en Facebook</a><br>
 Estado de la imagen: pendiente-descargar-desde-facebook. Nombre sugerido para la foto original: cafe-talante-bebidas-cafe-helado-frappe-2026-12-03.jpg.</div>
+<section class="social" aria-label="Compartir esta nota">
+<h2>Comparte esta nota</h2>
+<div class="fb-like" data-href="https://cafetalante.com/blog/2026-12-03-bebidas-cafe-helado-frappe.html" data-width="" data-layout="standard" data-action="like" data-size="large" data-share="true"></div>
+<div class="fb-send" data-href="https://cafetalante.com/blog/2026-12-03-bebidas-cafe-helado-frappe.html"></div>
+<div class="btns">
+<a class="btn-social" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcafetalante.com%2Fblog%2F2026-12-03-bebidas-cafe-helado-frappe.html" target="_blank" rel="noopener">Compartir en Facebook</a>
+<a class="btn-social" href="https://facebook.com/100063651457176/posts/pfbid0GsKctfuLGcRbJ7oHp7JWmyFwVEE5PvN4GT1EZFbzGYGjWifMubbNoV3kKKWxoQMwl/" target="_blank" rel="noopener">Enviar en Facebook (ver el post original)</a>
+<a class="btn-social ig" href="https://www.instagram.com/cafetalante/" target="_blank" rel="noopener">Ver en Instagram · @cafetalante</a>
+<button class="btn-social" type="button" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){})}else{navigator.clipboard.writeText(location.href);this.textContent='Enlace copiado'}">Compartir / copiar enlace</button>
+<button class="btn-social" type="button" onclick="window.print()">Imprimir</button>
+</div>
+<p class="nota-sdk">Instagram no permite dar Like ni compartir una nota web desde su botón: por eso aquí enlaza al perfil de Café Talante y al compartir nativo del navegador. El botón de Facebook requiere estar logueado en Facebook para dar Like o comentar.</p>
+</section>
+<section class="comentarios" aria-label="Comentarios de la publicación original">
+<h2>Comentarios</h2>
+<p>Comentarios de la publicación original en Facebook. Para comentar, inicia sesión en Facebook.</p>
+<h3>Publicación original en Facebook</h3><div class="fb-post" data-href="https://facebook.com/100063651457176/posts/pfbid0GsKctfuLGcRbJ7oHp7JWmyFwVEE5PvN4GT1EZFbzGYGjWifMubbNoV3kKKWxoQMwl/" data-width="100%" data-show-text="true"></div>
+<div class="fb-comments" data-href="https://facebook.com/100063651457176/posts/pfbid0GsKctfuLGcRbJ7oHp7JWmyFwVEE5PvN4GT1EZFbzGYGjWifMubbNoV3kKKWxoQMwl/" data-width="100%" data-numposts="5"></div>
+<p class="nota-sdk">Si el cuadro de arriba no carga, es porque Facebook bloqueó el SDK en tu navegador o la publicación no es pública. Los comentarios se pueden ver y escribir también en <a href="https://facebook.com/100063651457176/posts/pfbid0GsKctfuLGcRbJ7oHp7JWmyFwVEE5PvN4GT1EZFbzGYGjWifMubbNoV3kKKWxoQMwl/">la publicación original en Facebook</a>.</p>
+</section>
 <p><a href="index.html">← Todas las notas del blog</a></p>
 </main>
-<footer><div class="wrap"><p>Café Talante — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
+<footer><div class="wrap"><p>Café Talante® — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
 </body>
 </html>
