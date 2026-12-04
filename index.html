@@ -2,218 +2,391 @@
 <html lang="es-MX">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
-  <title>Café Talante | Café de origen de Oaxaca</title>
-  <meta name="description" content="Descubre cafés de origen de las sierras de Oaxaca. Café Talante: despierta tus mañanas con Talante.">
-  <link rel="canonical" href="https://www.cafetalante.com/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Café Talante — Café de origen de Oaxaca | Tienda, barra y café para llevar</title>
+  <meta name="description" content="Café Talante: café de origen de Oaxaca de las regiones Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma. Proceso lavado, tienda en línea, tienda local y barra de café en División Ote. 220-A, Oaxaca de Juárez. Un tributo a las mujeres que no se rinden.">
+  <meta name="keywords" content="café de Oaxaca, café de origen, café Sierra Norte Juárez, café Mixe, café Mazateca, café Pluma, café lavado, tienda de café Oaxaca, cafetería Oaxaca centro, barra móvil de café, Café Talante">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://cafetalante.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Café Talante | Café de origen de Oaxaca">
-  <meta property="og:description" content="Descubre Oaxaca en cada sorbo. Explora los cafés de origen de Café Talante.">
-  <meta property="og:image" content="https://www.cafetalante.com/assets/img/sn.jpg">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Café Talante">
+  <meta property="og:title" content="Café Talante — Café de origen de Oaxaca, tostado con orgullo">
+  <meta property="og:description" content="Cuatro orígenes de Oaxaca, proceso lavado. Tienda en línea, tienda local y barra de café en el centro de Oaxaca de Juárez.">
+  <meta property="og:url" content="https://cafetalante.com/">
+  <meta property="og:image" content="https://cafetalante.com/assets/img/sn.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Café Talante — Café de origen de Oaxaca">
+  <meta name="twitter:description" content="Sierra Norte Juárez · Mixe · Mazateca · Sur Pluma. Café lavado de Oaxaca, tienda y barra en el centro.">
+  <meta name="twitter:image" content="https://cafetalante.com/assets/img/sn.jpg">
+  <meta name="theme-color" content="#0d0a07">
   <link rel="icon" type="image/png" href="/assets/img/isotipo.png">
-  <link rel="preload" href="/assets/fonts/Libre%20Baskerville-a829f6e6f009cf7ab0570b54d7571f04.woff2?h=82f0ee5ebcaaf9cba44dfdf5edfb3c50" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/Libre%20Baskerville.css">
-  <link rel="stylesheet" href="/assets/css/Inter.css">
-  <link rel="stylesheet" href="/assets/css/talante-design.css">
-  <script defer src="/assets/js/talante-design.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/talante-rediseno.css">
+  <script defer src="/assets/js/talante-rediseno.js"></script>
   <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Café Talante",
-    "url": "https://www.cafetalante.com/",
-    "logo": "https://www.cafetalante.com/images/logo.png",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+52-951-409-9288",
-      "contactType": "Customer Service"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cafetalante.com/#organizacion",
+      "name": "Café Talante",
+      "url": "https://cafetalante.com/",
+      "logo": "https://cafetalante.com/assets/img/isotipo.png",
+      "email": "contacto@cafetalante.com",
+      "telephone": "+52 951 409 9288",
+      "slogan": "Un tributo a las mujeres que no se rinden",
+      "foundingDate": "2020",
+      "sameAs": ["https://www.facebook.com/cafetalante"],
+      "address": { "@id": "https://cafetalante.com/#direccion" }
     },
-    "sameAs": [
-      "https://www.facebook.com/cafetalante",
-      "https://www.instagram.com/cafetalante"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "url": "https://www.cafetalante.com/",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.cafetalante.com/tienda.html?q={search_term_string}",
-      "query-input": "required name=search_term_string"
+    {
+      "@type": "WebSite",
+      "@id": "https://cafetalante.com/#sitio",
+      "url": "https://cafetalante.com/",
+      "name": "Café Talante",
+      "inLanguage": "es-MX",
+      "publisher": { "@id": "https://cafetalante.com/#organizacion" }
+    },
+    {
+      "@type": "CafeOrCoffeeShop",
+      "@id": "https://cafetalante.com/#local",
+      "name": "Café Talante",
+      "url": "https://cafetalante.com/",
+      "logo": "https://cafetalante.com/assets/img/isotipo.png",
+      "email": "contacto@cafetalante.com",
+      "telephone": "+52 951 409 9288",
+      "servesCuisine": "Café de especialidad",
+      "currenciesAccepted": "MXN",
+      "sameAs": ["https://www.facebook.com/cafetalante"],
+      "geo": { "@type": "GeoCoordinates", "latitude": 17.065174, "longitude": -96.732961 },
+      "address": {
+        "@type": "PostalAddress",
+        "@id": "https://cafetalante.com/#direccion",
+        "streetAddress": "División Ote. 220-A, Santa María del Marquesado, centro",
+        "addressLocality": "Oaxaca de Juárez",
+        "addressRegion": "Oaxaca",
+        "postalCode": "68030",
+        "addressCountry": "MX"
+      },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://cafetalante.com/#origenes",
+      "name": "Cafés de origen de Café Talante",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "item": { "@id": "https://cafetalante.com/#cafe-sierra-norte" } },
+        { "@type": "ListItem", "position": 2, "item": { "@id": "https://cafetalante.com/#cafe-mixe" } },
+        { "@type": "ListItem", "position": 3, "item": { "@id": "https://cafetalante.com/#cafe-mazateca" } },
+        { "@type": "ListItem", "position": 4, "item": { "@id": "https://cafetalante.com/#cafe-sur-pluma" } }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://cafetalante.com/#cafe-sierra-norte",
+      "name": "Café Sierra Norte Juárez",
+      "category": "Café en grano",
+      "brand": { "@id": "https://cafetalante.com/#organizacion" },
+      "description": "Café de origen de la Sierra Norte Juárez, Oaxaca. Proceso lavado, 100% orgánico.",
+      "additionalProperty": { "@type": "PropertyValue", "name": "Orgánico", "value": "100% orgánico" },
+      "offers": { "@type": "AggregateOffer", "priceCurrency": "MXN", "lowPrice": "130", "highPrice": "500", "offerCount": "3", "availability": "https://schema.org/InStock" }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://cafetalante.com/#cafe-mixe",
+      "name": "Café Mixe",
+      "category": "Café en grano",
+      "brand": { "@id": "https://cafetalante.com/#organizacion" },
+      "description": "Café de origen de la región Mixe, Oaxaca. Proceso lavado, 100% orgánico.",
+      "additionalProperty": { "@type": "PropertyValue", "name": "Orgánico", "value": "100% orgánico" },
+      "offers": { "@type": "AggregateOffer", "priceCurrency": "MXN", "lowPrice": "130", "highPrice": "500", "offerCount": "3", "availability": "https://schema.org/InStock" }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://cafetalante.com/#cafe-mazateca",
+      "name": "Café Mazateca",
+      "category": "Café en grano",
+      "brand": { "@id": "https://cafetalante.com/#organizacion" },
+      "description": "Café de origen de la Sierra Mazateca, Oaxaca. Proceso lavado, 100% orgánico.",
+      "additionalProperty": { "@type": "PropertyValue", "name": "Orgánico", "value": "100% orgánico" },
+      "offers": { "@type": "AggregateOffer", "priceCurrency": "MXN", "lowPrice": "130", "highPrice": "500", "offerCount": "3", "availability": "https://schema.org/InStock" }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://cafetalante.com/#cafe-sur-pluma",
+      "name": "Café Sur Pluma",
+      "category": "Café en grano",
+      "brand": { "@id": "https://cafetalante.com/#organizacion" },
+      "description": "Café de origen del sur de Oaxaca, región Pluma. Proceso lavado, 100% orgánico.",
+      "additionalProperty": { "@type": "PropertyValue", "name": "Orgánico", "value": "100% orgánico" },
+      "offers": { "@type": "AggregateOffer", "priceCurrency": "MXN", "lowPrice": "130", "highPrice": "500", "offerCount": "3", "availability": "https://schema.org/InStock" }
     }
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "CafeOrCoffeeShop",
-    "name": "Café Talante",
-    "url": "https://www.cafetalante.com/",
-    "telephone": "+52-951-409-9288",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "División Ote. 220-A, Santa María del Marquesado",
-      "addressLocality": "Oaxaca de Juárez",
-      "addressRegion": "Oaxaca",
-      "postalCode": "68030",
-      "addressCountry": "MX"
-    },
-    "servesCuisine": "Café"
-  }
+  ]
+}
   </script>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-TJ2VNN75');</script>
-  <!-- End Google Tag Manager -->
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="site-header">
-    <div class="page-width nav-shell">
-      <a class="brand-lockup" href="/index.html" aria-label="Café Talante, inicio">
-        <img src="/assets/img/isotipo.png" width="32" height="38" alt="">
-        <span>Café Talante</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle>Menú</button>
-      <nav class="site-nav" id="main-navigation" aria-label="Navegación principal" data-site-nav>
-        <a href="/index.html" aria-current="page">Inicio</a>
-        <a href="/store.html">Catálogo</a>
-        <a href="#origenes">Orígenes</a>
-        <a href="#historia">Nuestra historia</a>
-        <a href="/contacto.html">Contacto</a>
-        <a class="nav-order" href="https://wa.me/529514099288?text=Hola%2C%20quiero%20conocer%20los%20caf%C3%A9s%20de%20Caf%C3%A9%20Talante" target="_blank" rel="noopener">Pedir café</a>
-      </nav>
-    </div>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="/"><img class="brand-logo" src="/assets/img/isotipo.png" alt="Logotipo de Café Talante: planta de café con mariposa, en su color original coral rosadito" width="256" height="300"><span class="brand-txt">Café Talante <small>Oaxaca · Café de origen</small></span></a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/" aria-current="page">Inicio</a>
+      <a href="/#origenes">Orígenes</a>
+      <span class="nav-item" id="sobreItem">
+        <a href="/sobre.html">Sobre</a><button type="button" class="sub-toggle" id="subToggle" aria-expanded="false" aria-haspopup="true" aria-label="Abrir submenú de Sobre">▾</button>
+        <span class="submenu" role="menu" aria-label="Submenú de Sobre">
+          <a href="/sobre.html#equipo" role="menuitem"><strong>Team</strong><span>El equipo de Café Talante</span></a>
+          <a href="/sobre.html#claudia-jimenez" role="menuitem"><strong>Claudia Jiménez Becerril</strong><span>Dirección</span></a>
+          <a href="/sobre.html#victor-lopez" role="menuitem"><strong>Víctor López López</strong><span>Catador Q Grader y Tostador</span></a>
+        </span>
+      </span>
+      <a href="/#barra">Barra</a>
+      <a href="/store.html">Tienda</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contacto.html">Contacto</a>
+    </nav>
   </header>
 
-  <main id="contenido">
-    <section class="hero">
-      <div class="page-width hero-sheet">
-        <div class="hero-copy">
-          <h1>Despierta tus mañanas con Talante.</h1>
-          <p>Café de origen único, fresco y tostado con orgullo en Oaxaca. Elige una región y consulta la presentación que quieres llevar a casa.</p>
-          <div class="hero-actions">
-            <a class="button button--outline" href="/store.html">Explorar el catálogo</a>
+  <main id="inicio">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Café Talante">
+      <div class="hero-bg" data-parallax-wrap><img id="heroImg" src="/assets/img/tueste.webp" onerror="this.onerror=null;this.src='/images/cafeprincipal/background.jpg'" alt="Granos de café recién tostados cayendo con vapor" fetchpriority="high"></div>
+      <div class="hero-inner">
+        <div class="hero-brandmark">
+          <img src="/assets/img/isotipo.png" alt="Logotipo de Café Talante en su versión original, color coral rosadito: planta de café con frutos y una mariposa" width="256" height="300">
+          <span>Café de origen · Oaxaca</span>
+        </div>
+        <p class="hero-kicker">Café de origen · Oaxaca, México</p>
+        <h1>Café de origen de Oaxaca, tostado con orgullo y servido con <em>Talante</em></h1>
+        <p class="hero-sub">Cuatro regiones, un mismo carácter: Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma. Café 100% orgánico, de proceso lavado, de productoras y productores oaxaqueños, en tienda en línea, tienda local y barra de café en el centro de Oaxaca de Juárez.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-dorado" href="#tienda">Comprar café de origen</a>
+          <a class="btn btn-borde" href="#barra">Tomar café aquí</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>Tienda y barra</strong> · División Ote. 220-A, centro</span>
+          <span><strong>Lun–Vie</strong> 8:00–17:00 · <strong>Sáb</strong> 9:00–17:00</span>
+          <span><strong>Dom</strong> cerrado</span>
+          <span><strong>Desde 2020</strong> · Oaxaca de Juárez</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE · sticky: "Café 100% orgánico" fijo; el resto se desliza lento a la izquierda -->
+    <div class="marquee"><span class="marquee-fixed"><span class="mq-cafe">Café</span> <b>100% orgánico</b></span><div class="marquee-view" aria-hidden="true"><div class="marquee-track" id="mqTrack">
+      <span>Café de Oaxaca <b>·</b></span><span>Sierra Norte Juárez <b>·</b></span><span>Mixe <b>·</b></span><span>Mazateca <b>·</b></span><span>Sur Pluma <b>·</b></span><span>Proceso lavado <b>·</b></span><span>Tienda en línea <b>·</b></span><span>Barra de café <b>·</b></span><span>Barra móvil para eventos <b>·</b></span>
+    </div></div></div>
+
+    <!-- ORÍGENES -->
+    <section class="section" id="origenes">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Nuestros orígenes</p>
+          <h2>Cuatro regiones de Oaxaca, <em>cuatro caracteres</em> en taza</h2>
+          <p>Los cafés oficiales de Café Talante, todos 100% orgánicos y de proceso lavado. Elige un origen y tu presentación: los precios son los publicados en la tienda, $130, $230 y $500 según presentación.</p>
+        </div>
+
+        <div class="origin-picker" role="tablist" aria-label="Elegir origen de café" id="originPicker"></div>
+
+        <article class="origin-panel" id="originPanel" aria-live="polite">
+          <div class="origin-photo">
+            <img id="opImg" src="/assets/img/sn.jpg" alt="Bolsa oficial de Café Sierra Norte Juárez de Café Talante, foto del repo oficial" data-parallax="0.06">
+            <span class="badge" id="opBadge">Proceso lavado</span>
           </div>
-          <div class="hero-order">
-            <div class="order-panel" data-order-form>
-              <label class="order-field">Origen
-                <select name="origin" aria-label="Selecciona el origen del café">
-                  <option>Sierra Norte Juárez</option>
-                  <option>Sierra Norte Mixe</option>
-                  <option>Sierra Mazateca</option>
-                  <option>Sierra Sur · Pluma</option>
-                </select>
-              </label>
-              <label class="order-field">Presentación
-                <select name="weight" aria-label="Selecciona la presentación">
-                  <option value="250" data-price="130">250 g</option>
-                  <option value="454" data-price="230">454 g</option>
-                  <option value="1000" data-price="500">1 kg</option>
-                </select>
-              </label>
-              <div class="order-price">
-                <span>Precio publicado</span>
-                <output data-price-output aria-live="polite">$130 MXN</output>
+          <div class="origin-info">
+            <div>
+              <h3 id="opName">Café Sierra Norte Juárez</h3>
+              <p id="opDesc">Café de origen de la Sierra Norte Juárez, una de las cuatro regiones cafetaleras de Oaxaca que forman la colección de Café Talante.</p>
+            </div>
+            <dl class="ficha">
+              <div><dt>Origen</dt><dd id="opRegion">Sierra Norte Juárez, Oaxaca</dd></div>
+              <div><dt>Proceso</dt><dd>Lavado</dd></div>
+              <div><dt>Orgánico</dt><dd>100% orgánico</dd></div>
+              <div><dt>Marca</dt><dd>Café Talante</dd></div>
+              <div><dt>Venta</dt><dd>Tienda en línea y tienda local</dd></div>
+            </dl>
+            <div class="price-row">
+              <span class="lbl">Presentación · precio oficial</span>
+              <div id="priceBtns" style="display:flex;gap:.5rem;flex-wrap:wrap"></div>
+              <div style="display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin-top:.4rem">
+                <span class="price-final" id="opPrice">$130 <small>MXN</small></span>
+                <a class="btn btn-dorado" href="#tienda" style="min-height:44px;padding:.6rem 1.2rem">Ver en tienda</a>
               </div>
-              <a class="button" data-order-link href="https://wa.me/529514099288?text=Hola%2C%20quiero%20informes%20sobre%20el%20caf%C3%A9%20de%20Caf%C3%A9%20Talante" target="_blank" rel="noopener">Consultar por WhatsApp</a>
-              <p class="order-note">Precios publicados en el catálogo; confirma disponibilidad por WhatsApp.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESO · scroll a media pantalla -->
+    <section class="proceso section" id="proceso">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Del cafetal a la taza</p>
+          <h2>El recorrido de cada <em>grano</em></h2>
+          <p>Algunas secciones se leen a media pantalla: la imagen se queda contigo mientras el texto avanza, paso a paso.</p>
+        </div>
+        <div class="proceso-grid">
+          <div class="proceso-sticky" aria-hidden="true">
+            <img src="/images/cafeprincipal/467909692_18049723337296805_9114623281650093010_n.jpg" alt="" class="on" data-step-img="0">
+            <img src="/images/portfolio/gallery/482797224_18060542285296805_5109557740968513125_n.jpg" alt="" data-step-img="1">
+            <img src="/assets/img/tueste.webp" onerror="this.onerror=null;this.src='/images/cafeprincipal/background.jpg'" alt="" data-step-img="2">
+            <img src="/images/local/local%20comercial%20(4).webp" alt="" data-step-img="3" style="max-height:100%">
+            <span class="cap" id="stepCap">1 · El cafetal</span>
+          </div>
+          <div>
+            <div class="paso" data-step="0"><span class="num">Paso 01</span><h3>El cafetal</h3><p>Todo empieza en las sierras de Oaxaca. Café Talante se define como un tributo a las mujeres que no se rinden y generan impacto en su comunidad: ese es el sentido detrás de cada origen de la casa.</p></div>
+            <div class="paso" data-step="1"><span class="num">Paso 02</span><h3>La cosecha y el proceso lavado</h3><p>Los cuatro orígenes de la casa — Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma — se trabajan con proceso lavado, el sello publicado de cada café de la tienda.</p></div>
+            <div class="paso" data-step="2"><span class="num">Paso 03</span><h3>El tueste</h3><p>El grano se tuesta para llevarlo de la región a la bolsa y de la bolsa a tu cocina, con el carácter de su origen intacto.</p></div>
+            <div class="paso" data-step="3"><span class="num">Paso 04</span><h3>En barra y en taza</h3><p>En División Ote. 220-A lo servimos recién hecho: para tomar café con calma en el centro de Oaxaca o para llevar a casa en grano.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE · TEASER -->
+    <section class="section" id="sobre">
+      <div class="wrap">
+        <div class="sobre-grid">
+          <div class="sobre-photos reveal">
+            <figure class="sobre-photo sobre-photo--wide">
+              <img src="/images/cafeprincipal/472732724_1130603472007835_431378356237522965_n.jpg" alt="Productoras y productores entre los cafetos de la sierra de Oaxaca, con las montañas de fondo, foto del repo oficial" loading="lazy">
+            </figure>
+            <figure class="sobre-photo">
+              <img src="/images/cafeprincipal/tarjetaencafe.jpg" alt="Tarjeta de Café Talante sobre granos de café tostado, foto del repo oficial" data-parallax="-0.07">
+            </figure>
+            <figure class="sobre-photo sobre-photo--wide">
+              <img src="/assets/img/Copia%20de%20_DSC5516.jpg" alt="Paisaje de la sierra de Oaxaca entre nubes, territorio de los cafetales de Café Talante, foto del repo oficial" loading="lazy">
+            </figure>
+          </div>
+          <div class="sobre-txt reveal" data-delay="1">
+            <p class="kicker">Sobre Café Talante · Historia</p>
+            <h2>Un tributo a las mujeres <em>que no se rinden</em></h2>
+            <p>Café Talante inicia operaciones en el año 2020, uno de los años con mayor incertidumbre en el mundo, pero con el Talante emprendedor que caracteriza al equipo, se identifican dos objetivos muy claros:</p>
+            <p>El primero, fortalecer la producción en campo, a través del apoyo directo a las manos encargadas de crecer, cuidar y cosechar los cafetales. El segundo, ofrecer a nuestra comunidad el mejor café cultivado en el Estado de Oaxaca y encontrar los perfiles más únicos.</p>
+            <div class="mision">
+              <p class="mk">Nuestra misión</p>
+              <blockquote>“Ser un proyecto con Talante ético, que trabaje para garantizar la sostenibilidad productiva, económica y ambiental del Café Oaxaqueño y que, a su vez, aporte al desarrollo integral de las comunidades, al mismo tiempo que le permite al consumidor vivir la experiencia de <em>saborear un pedazo de Oaxaca en cada taza</em>”.</blockquote>
+            </div>
+            <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem">
+              <a class="btn btn-dorado" href="/sobre.html">Conoce nuestra historia</a>
+              <a class="btn btn-borde" href="/sobre.html#equipo">Conoce al equipo</a>
             </div>
           </div>
         </div>
-        <figure class="hero-visual">
-          <div class="hero-image-frame">
-            <img src="/assets/img/sn.jpg" alt="Bolsa de café Sierra Norte de Café Talante" width="1440" height="1920" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- BARRA · SLIDER -->
+    <section class="barra section" id="barra">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Para tomar café · Barra móvil</p>
+          <h2>La barra, <em>en casa y en tu evento</em></h2>
+          <p>En el local te esperamos para tomar café en el centro de Oaxaca. Y con la barra móvil, Café Talante llega a tus eventos con el mismo café de origen.</p>
+        </div>
+        <figure class="slider reveal" id="slider" style="margin:0">
+          <div class="slides" id="slides">
+            <figure class="slide" style="margin:0"><img src="/images/cafeprincipal/background.jpg" alt="Taza de café con el isotipo de Café Talante, foto del repo oficial"><figcaption><strong>En taza, recién servido</strong>El café de origen de la casa, servido en el centro de Oaxaca de Juárez.</figcaption></figure>
+            <figure class="slide" style="margin:0"><img src="/images/local/local%20comercial%20(3).webp" alt="Barra del local de Café Talante con su máquina y carta, foto del repo oficial"><figcaption><strong>La barra de la casa</strong>El mostrador de Café Talante en División Ote. 220-A, con la carta de la barra.</figcaption></figure>
+            <figure class="slide" style="margin:0"><img src="/images/local/local%20comercial%20(2).webp" alt="Interior del local de Café Talante con productos de la casa, foto del repo oficial"><figcaption><strong>El expendio por dentro</strong>Productos y accesorios de la casa en la tienda local.</figcaption></figure>
           </div>
-          <figcaption><span>Sierra Norte</span><span>Oaxaca, México</span></figcaption>
+          <div class="dots" id="dots" role="tablist" aria-label="Elegir foto del slider"></div>
+          <div class="slider-ui">
+            <button type="button" id="prevBtn" aria-label="Foto anterior">←</button>
+            <button type="button" id="nextBtn" aria-label="Foto siguiente">→</button>
+          </div>
         </figure>
       </div>
     </section>
 
-    <section class="section page-width" id="origenes" aria-labelledby="origin-title">
-      <h2 class="section-heading" id="origin-title">Cuatro regiones. Una historia de origen.</h2>
-      <p class="section-intro">Explora los cafés por sierra, proceso y comunidades productoras. Cada ficha conserva los datos publicados para que elijas con claridad.</p>
-      <div class="origin-index">
-        <a class="origin-entry" href="/store.html#norte-juarez">
-          <strong>Sierra Norte Juárez</strong>
-          <span>Proceso lavado</span>
-          <span class="origin-altitude">1,200–1,650 m s. n. m.</span>
-          <span class="origin-action">Ver café</span>
-        </a>
-        <a class="origin-entry" href="/store.html#norte-mixe">
-          <strong>Sierra Norte Mixe</strong>
-          <span>Proceso lavado</span>
-          <span class="origin-altitude">1,250–1,800 m s. n. m.</span>
-          <span class="origin-action">Ver café</span>
-        </a>
-        <a class="origin-entry" href="/store.html#mazateca">
-          <strong>Sierra Mazateca</strong>
-          <span>Flores Magón · proceso lavado</span>
-          <span class="origin-altitude">1,500–2,000 m s. n. m.</span>
-          <span class="origin-action">Ver café</span>
-        </a>
-        <a class="origin-entry" href="/store.html#sierra-sur">
-          <strong>Sierra Sur · Pluma</strong>
-          <span>Proceso lavado</span>
-          <span class="origin-altitude">1,000–1,650 m s. n. m.</span>
-          <span class="origin-action">Ver café</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="section section--paper" id="historia" aria-labelledby="story-title">
-      <div class="page-width story-layout">
-        <figure class="story-image" data-reveal>
-          <img src="/images/cafeprincipal/tarjetaencafe.jpg" alt="Taza de café preparada con Café Talante" width="1080" height="1000" loading="lazy">
-          <figcaption>Del origen a tu taza, con Talante.</figcaption>
-        </figure>
-        <div class="story-copy">
-          <h2 id="story-title">Una taza también puede contar quién la hizo posible.</h2>
-          <p>Este proyecto nació en 2020 con la intención de crear comunidad y dar mayor visibilidad al trabajo de las mujeres productoras de café en Oaxaca.</p>
-          <p>Conoce las regiones, las variedades y las comunidades que aparecen en la información de cada café.</p>
-          <a class="text-link" href="/store.html">Conocer los cafés</a>
+    <!-- TIENDA · TEASER -->
+    <section class="section" id="tienda">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Tienda en línea</p>
+          <h2>Los cafés oficiales, <em>tal como están publicados</em></h2>
+          <p>Mismos nombres, precios y proceso del sitio oficial. Presentaciones de $130, $230 y $500 MXN según tamaño, y la revista Lo Mejor del Café a $150, disponible para adquirir.</p>
+        </div>
+        <div class="tienda-grid" id="tiendaGrid"></div>
+        <div style="display:flex;justify-content:center;margin-top:2rem">
+          <a class="btn btn-dorado" href="/store.html">Ver la tienda completa</a>
         </div>
       </div>
     </section>
 
-    <section class="section page-width" aria-labelledby="visit-title">
-      <div class="location-band" data-reveal>
-        <div>
-          <h2 id="visit-title">Café Talante, en Oaxaca de Juárez.</h2>
-          <p>División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oaxaca.</p>
+    <!-- FAQ -->
+    <section class="section" id="faq" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head center reveal">
+          <p class="kicker">Preguntas frecuentes</p>
+          <h2>Antes de tu <em>visita</em></h2>
         </div>
-        <a class="button" href="/contacto.html">Visítanos y contáctanos</a>
+        <div class="faq reveal">
+          <details><summary>¿Dónde está Café Talante?</summary><p>En División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax.</p></details>
+          <details><summary>¿Cuál es el horario?</summary><p>Lunes a viernes de 8:00 a 17:00, sábado de 9:00 a 17:00 y domingo cerrado.</p></details>
+          <details><summary>¿Qué orígenes de café venden?</summary><p>Cuatro orígenes de Oaxaca: Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma, todos 100% orgánicos y de proceso lavado.</p></details>
+          <details><summary>¿Cuánto cuesta el café?</summary><p>Según la presentación: $130, $230 o $500 MXN, los precios publicados en la tienda oficial.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO · TEASER -->
+    <section class="contacto section" id="contacto">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Contacto · Tienda local</p>
+          <h2>Visítanos en el <em>centro de Oaxaca</em></h2>
+        </div>
+        <div class="contacto-grid">
+          <div class="contacto-photo reveal"><img src="/images/local/local%20comercial%20(1).webp" alt="Fachada del local de Café Talante en División Ote. 220-A, Oaxaca de Juárez, foto del repo oficial" data-parallax="0.05"></div>
+          <div class="reveal" data-delay="1">
+            <div class="dato"><span>Dirección</span><strong>División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax.</strong></div>
+            <div class="dato"><span>Horario</span><strong>Lunes a viernes · 8:00–17:00 &nbsp;|&nbsp; Sábado · 9:00–17:00 &nbsp;|&nbsp; Domingo · Cerrado</strong></div>
+            <div class="dato"><span>Teléfono</span><a href="tel:+529514099288">+52 951 409 9288</a></div>
+            <div class="dato"><span>Correo</span><a href="mailto:contacto@cafetalante.com">contacto@cafetalante.com</a></div>
+            <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem">
+              <a class="btn btn-dorado" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+Talante+Divisi%C3%B3n+Ote.+220-A+Oaxaca+de+Ju%C3%A1rez" target="_blank" rel="noopener">Cómo llegar</a>
+              <a class="btn btn-borde" href="/contacto.html">Más formas de contacto</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="page-width">
-      <div class="footer-main">
-        <div>
-          <div class="footer-brand">
-            <img src="/assets/img/isotipo.png" width="37" height="44" alt="">
-            <span>Café Talante</span>
-          </div>
-          <p>Café de origen de Oaxaca. Despierta tus mañanas con Talante.</p>
-          <address>División Ote. 220-A, Oaxaca de Juárez, Oaxaca.</address>
-        </div>
-        <nav class="footer-links" aria-label="Enlaces de pie de página">
-          <a href="/store.html">Catálogo</a>
-          <a href="/contacto.html">Contacto</a>
-          <a href="mailto:contacto@cafetalante.com">Correo</a>
-          <a href="https://www.instagram.com/cafetalante/" target="_blank" rel="noopener">Instagram</a>
-          <a href="/legal.html">Aviso de privacidad</a>
-        </nav>
+  <footer>
+    <div class="foot">
+      <div>
+        <span class="brand"><img class="brand-logo" src="/assets/img/isotipo.png" alt="" aria-hidden="true" width="256" height="300"><span class="brand-txt">Café Talante</span></span>
+        <p>Café de origen de Oaxaca — Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma. Tienda en línea, tienda local y barra de café. Un tributo a las mujeres que no se rinden.</p>
+        <p>División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax.<br>
+        Lun–Vie 8:00–17:00 · Sáb 9:00–17:00 · Dom cerrado<br>
+        <a href="tel:+529514099288">+52 951 409 9288</a> · <a href="mailto:contacto@cafetalante.com">contacto@cafetalante.com</a></p>
       </div>
-      <div class="footer-bottom">
-        <span>© Café Talante</span>
-        <span>Hecho en Oaxaca</span>
-      </div>
+      <nav aria-label="Pie de página">
+        <a href="/#origenes">Orígenes</a>
+        <a href="/sobre.html">Sobre Café Talante</a>
+        <a href="/sobre.html#equipo">Team · Equipo</a>
+        <a href="/#barra">Barra y barra móvil</a>
+        <a href="/store.html">Tienda</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+    <div class="legal-line">
+      <span>© Café Talante · Oaxaca de Juárez, Oax.</span>
+      <a href="legal.html" id="legalLink">Aviso de privacidad</a>
     </div>
   </footer>
 </body>
