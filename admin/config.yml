@@ -1,0 +1,97 @@
+# Decap CMS — configuración del /admin de Café Talante
+# ANTES DE PUBLICAR: sustituir TU-OAUTH-PROXY por la URL real del proxy OAuth
+# (ver admin/README.md y oauth-proxy/worker.js). Sin proxy, Decap no puede
+# completar el login de GitHub en un sitio estático de GitHub Pages.
+backend:
+  name: github
+  repo: LuisJacoboRoy/webtalante
+  branch: main
+  base_url: https://TU-OAUTH-PROXY.example.workers.dev
+  auth_endpoint: auth
+  cms_label_prefix: "cafetalante/"
+media_folder: "assets/blog"
+public_folder: "/assets/blog"
+site_url: https://cafetalante.com
+display_url: https://cafetalante.com
+locale: es
+editorial_workflow: false
+collections:
+  - name: "notas"
+    label: "Notas y eventos del blog"
+    folder: "content/notas"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Fecha original de publicación (conservar la del post o fuente)", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ss-06:00"}
+      - label: "Tipo"
+        name: "tipo"
+        widget: "select"
+        options: ["nota", "evento", "reseña", "entrevista"]
+      - {label: "Autor", name: "autor", widget: "string", default: "Café Talante"}
+      - {label: "Fuente (nombre)", name: "fuente", widget: "string"}
+      - {label: "Fuente (enlace original)", name: "fuente_url", widget: "string"}
+      - {label: "Tags", name: "tags", widget: "list"}
+      - {label: "Imagen", name: "imagen", widget: "image", required: false}
+      - {label: "Estado de la imagen", name: "imagen_status", widget: "select", options: ["foto-real", "foto-real-repo", "imagen-representativa", "pendiente-descargar-desde-facebook", "video-reel-embed"], required: false}
+      - {label: "Video (URL del reel, si aplica)", name: "video_embed_url", widget: "string", required: false}
+      - {label: "Publicado", name: "publicado", widget: "boolean", default: true}
+      - label: "Evento (solo si es tipo evento y se confirma fecha, hora y lugar)"
+        name: "evento"
+        widget: "object"
+        required: false
+        fields:
+          - {label: "Inicio", name: "startDate", widget: "datetime", required: false}
+          - {label: "Fin", name: "endDate", widget: "datetime", required: false}
+          - {label: "Lugar", name: "location", widget: "string", required: false}
+      - {label: "Cuerpo de la nota", name: "body", widget: "markdown"}
+  - name: "productos"
+    label: "Productos oficiales"
+    folder: "content/productos"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Nombre", name: "title", widget: "string"}
+      - {label: "Proceso", name: "proceso", widget: "string", required: false}
+      - {label: "Altura", name: "altura", widget: "string", required: false}
+      - {label: "Variedades", name: "variedades", widget: "string", required: false}
+      - {label: "Comunidades", name: "comunidades", widget: "string", required: false}
+      - {label: "Imagen", name: "imagen", widget: "image", required: false}
+      - label: "Precios"
+        name: "precios"
+        widget: "list"
+        fields:
+          - {label: "Presentación", name: "presentacion", widget: "string"}
+          - {label: "Precio", name: "precio", widget: "number"}
+          - {label: "Moneda", name: "moneda", widget: "select", options: ["MXN", "USD"]}
+      - {label: "Publicado", name: "publicado", widget: "boolean", default: true}
+      - {label: "Cuerpo", name: "body", widget: "markdown"}
+  - name: "equipo"
+    label: "Team"
+    folder: "content/equipo"
+    create: false
+    slug: "{{slug}}"
+    fields:
+      - {label: "Nombre", name: "name", widget: "string"}
+      - {label: "Cargo", name: "cargo", widget: "string"}
+      - {label: "Puesto (jobTitle)", name: "jobTitle", widget: "string"}
+      - {label: "Foto", name: "imagen", widget: "image", required: false}
+      - {label: "Sabe de (knowsAbout)", name: "knowsAbout", widget: "list", required: false}
+      - label: "Premios, menciones y eventos (solo verificados, con fuente)"
+        name: "premios"
+        widget: "list"
+        fields:
+          - {label: "Texto", name: "texto", widget: "text"}
+          - {label: "Fuente", name: "fuente", widget: "string"}
+          - {label: "URL de la fuente", name: "url", widget: "string"}
+      - {label: "Biografía", name: "body", widget: "markdown"}
+  - name: "historia"
+    label: "Historia y Productores"
+    files:
+      - name: "historia"
+        label: "Historia y Productores"
+        file: "content/historia.md"
+        fields:
+          - {label: "Título", name: "title", widget: "string"}
+          - {label: "Fundación", name: "fundacion", widget: "number"}
+          - {label: "Cuerpo", name: "body", widget: "markdown"}
