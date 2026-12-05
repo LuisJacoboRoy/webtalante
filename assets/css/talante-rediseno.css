@@ -352,7 +352,7 @@ img{height:auto}
 .hero-inner{margin-inline:auto;text-shadow:var(--sombra-txt)}
 .btn,button{text-shadow:none}
 .hero h1,.hero-sub,.hero-kicker,.hero-meta,.hero-brandmark span{text-shadow:var(--sombra-txt)}
-.hero-sub,.sec-head p,.origin-info p,.paso p,.sobre-txt p,.faq details p,.legal-view p,.legal-view li,.prod p,.historia-cols p,.prod-txt p,.premio p,.mision p.intro{text-align:justify;hyphens:auto;text-justify:inter-word;overflow-wrap:break-word}
+.hero-sub,.sec-head p,.origin-info p,.paso p,.sobre-txt p,.faq details p,.legal-view p,.legal-view li,.prod p,.historia-cols p,.prod-txt p,.premio p,.mision p.intro{text-align:justify;hyphens:auto;overflow-wrap:break-word}
 .prod-photo figcaption{text-shadow:var(--sombra-txt)}
 .sec-head.center p{text-align:center}
 .hero-sub{text-align:left}
