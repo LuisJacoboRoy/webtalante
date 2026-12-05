@@ -112,9 +112,9 @@
 
   var rev = document.createElement("article");
   rev.className = "prod reveal";
-  rev.innerHTML = '<div class="ph ph--mag"><img src="/assets/img/Cafe-Talante-Banner_Lo-Mejor-del-Cafe.jpg" alt="Portada de la Revista Lo Mejor del Café, número 68 de 2026, con el equipo de Tres Tigres Felices" loading="lazy"></div>' +
-    '<div class="bd"><h3>Revista Lo Mejor del Café</h3><p>N.º 68 · 2026 — «Tres Tigres Felices, un propósito: visibilizar el café mexicano» · Disponible para adquirir</p>' +
-    '<p class="cred">Portada: Revista Lo Mejor del Café · <a href="https://lomejordelcafe.mx/ediciones/" target="_blank" rel="noopener">lomejordelcafe.mx</a></p>' +
+  rev.innerHTML = '<div class="ph ph--mag"><img src="https://lomejordelcafe.mx/wp-content/uploads/2025/01/Oaxaca-Vol-II_Lo-Mejor-del-Cafe.png" alt="Portada de la edición Oaxaca de la Revista Lo Mejor del Café: ilustración de una mujer con traje tradicional colorido sosteniendo una taza verde" loading="lazy"></div>' +
+    '<div class="bd"><h3>Revista Lo Mejor del Café</h3><p>Edición Oaxaca — la revista que celebra el café mexicano dedica esta edición a Oaxaca y a su gente cafetalera. Llévate tu ejemplar en Café Talante y suscríbete en lomejordelcafe.mx para recibir cada nueva edición y no perderte ninguna historia del café de México.</p>' +
+    '<p class="cred">Portada: Revista Lo Mejor del Café, edición Oaxaca · <a href="https://lomejordelcafe.mx/ediciones/" target="_blank" rel="noopener">lomejordelcafe.mx</a></p>' +
     '<div class="pr"><strong>$150</strong><span>MXN</span></div></div>';
   grid.appendChild(rev);
   }
@@ -179,12 +179,13 @@
   }, {rootMargin:"-42% 0px -42% 0px"});
   document.querySelectorAll(".paso").forEach(function(p){ ioSteps.observe(p); });
 
-  /* ---------- Slider con auto-avance ---------- */
+  /* ---------- Slider con auto-avance (sin puntos; flechas y pie de foto) ---------- */
   var slides = document.getElementById("slides");
-  if(slides && document.getElementById("dots")){
+  if(slides){
   var total = slides.children.length;
   var dotsBox = document.getElementById("dots");
   var idx = 0, timer = null;
+  if(dotsBox){
   for(var d = 0; d < total; d++){
     (function(d){
       var b = document.createElement("button");
@@ -194,10 +195,11 @@
       dotsBox.appendChild(b);
     })(d);
   }
+  }
   function go(i){
     idx = (i + total) % total;
     slides.style.transform = "translateX(-" + (idx * 100) + "%)";
-    Array.prototype.forEach.call(dotsBox.children, function(dt, j){ dt.setAttribute("aria-current", j===idx ? "true":"false"); });
+    if(dotsBox){ Array.prototype.forEach.call(dotsBox.children, function(dt, j){ dt.setAttribute("aria-current", j===idx ? "true":"false"); }); }
   }
   function start(){ if(reduce) return; timer = setInterval(function(){ go(idx+1); }, 5000); }
   function stop(){ if(timer) clearInterval(timer); timer = null; }
