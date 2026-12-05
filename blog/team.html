@@ -25,6 +25,7 @@ time{opacity:.85}footer{border-top:1px solid #3a3128;padding:1.5rem 0;font-size:
 .fuente{background:#14100d;border-left:3px solid #c9a86a;padding:1rem;margin:1.5rem 0}
 img{max-width:100%}
 @media(max-width:640px){.wrap{width:94%}}
+.breadcrumb{margin:0 0 1rem;padding:.5rem 0;font-size:.9rem}.breadcrumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.breadcrumb li+li::before{content:"›";margin-right:.35rem;opacity:.6}.breadcrumb a{color:#c9a86a;text-decoration:none}.breadcrumb [aria-current="page"]{opacity:.85}
 </style>
 <script type="application/ld+json">
 {
@@ -365,6 +366,29 @@ img{max-width:100%}
       "width": 256,
       "height": 300,
       "inLanguage": "es-MX"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://cafetalante.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://cafetalante.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Team",
+          "item": "https://cafetalante.com/blog/team.html"
+        }
+      ]
     }
   ]
 }
@@ -373,6 +397,7 @@ img{max-width:100%}
 <body>
 <header><div class="wrap"><img src="../assets/img/isotipo.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
 <main class="wrap">
+<nav class="breadcrumb" aria-label="breadcrumb"><ol><li><a href="https://cafetalante.com/">Inicio</a></li><li><a href="https://cafetalante.com/blog/">Blog</a></li><li aria-current="page">Team</li></ol></nav>
 <p><a href="index.html">← Blog</a></p>
 <h1>Team · Equipo</h1>
 <p>Las personas detrás de Café Talante. Claudia Jiménez Becerril y Víctor López López son fundadores y propietarios de Café Talante. Cada ficha lleva su schema Person con premios, menciones y eventos verificados con su fuente.</p>
