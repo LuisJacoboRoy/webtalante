@@ -464,3 +464,9 @@ nav.breadcrumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap
 nav.breadcrumb li+li::before{content:"›";margin-right:.35rem;opacity:.6}
 nav.breadcrumb a{color:#c9a86a;text-decoration:none}
 nav.breadcrumb [aria-current="page"]{opacity:.85}
+
+/* ---------- Foto íntegra del tributo (muestra, cambio 4) ---------- */
+.sobre-photo--integra{aspect-ratio:auto;overflow:visible}
+.sobre-photo--integra img{height:auto !important;object-fit:contain !important}
+a.nota-link{text-decoration:none}
+a.nota-link:hover{border-color:var(--dorado);color:var(--crema)}
