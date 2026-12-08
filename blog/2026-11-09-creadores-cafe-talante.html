@@ -37,6 +37,27 @@ img{max-width:100%}
 @media(max-width:640px){.wrap{width:94%}}
 @media print{header,footer,.social,.comentarios,nav{display:none!important}body{background:#fff;color:#000}.wrap{width:100%;max-width:none}}
 .breadcrumb{margin:0 0 1rem;padding:.5rem 0;font-size:.9rem}.breadcrumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.breadcrumb li+li::before{content:"›";margin-right:.35rem;opacity:.6}.breadcrumb a{color:#c9a86a;text-decoration:none}.breadcrumb [aria-current="page"]{opacity:.85}
+
+/* Navbar unificado con el index: negro+crema, serif, una linea, submenu Sobre/Team */
+.nav{position:sticky;top:0;z-index:55;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem;padding:.7rem 4%;background:rgba(13,11,9,.94);border-bottom:1px solid #3a3128}
+.nav.scrolled{background:rgba(13,11,9,.98);box-shadow:0 .4rem 1.2rem rgba(0,0,0,.4)}
+.brand{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:1.28rem;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:.6rem;color:#f2e8d5}
+.brand small{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#c9a86a}
+.brand-logo{height:2.875rem;width:auto}
+.brand-txt{display:flex;align-items:baseline;gap:.55rem;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:.15rem;flex-wrap:nowrap;white-space:nowrap}
+.nav-links a{margin:0;text-decoration:none;font-size:.86rem;font-weight:600;padding:.5rem .55rem;border-radius:8px;display:inline-flex;align-items:center;letter-spacing:.03em;color:#f2e8d5}
+.nav-links a:hover{background:rgba(242,232,213,.06);color:#c9a86a}
+.nav-item{position:relative;display:inline-flex;align-items:center}
+.sub-toggle{min-height:40px;width:1.6rem;border:0;background:transparent;color:#f2e8d5;font-size:.72rem;padding:0;display:grid;place-items:center;border-radius:8px;cursor:pointer;font-family:Georgia,'Times New Roman',serif}
+.sub-toggle:hover{color:#c9a86a}
+.submenu{position:absolute;top:calc(100% + .45rem);left:50%;transform:translate(-50%,0);min-width:13.5rem;background:rgba(20,16,11,.98);border:1px solid #3a3128;border-radius:14px;padding:.45rem;display:none;gap:.15rem;box-shadow:0 1.2rem 2.6rem rgba(0,0,0,.55);z-index:75}
+.nav-item:hover .submenu,.nav-item:focus-within .submenu,.nav-item.open .submenu{display:grid}
+.submenu a{display:flex !important;flex-direction:column;align-items:flex-start !important;gap:.1rem;padding:.6rem .75rem !important;border-radius:10px}
+.submenu a strong{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:.98rem;letter-spacing:.04em}
+.submenu a span{font-size:.74rem;opacity:.75;font-weight:600;letter-spacing:.03em}
+@media(max-width:1024px){.brand small{display:none}}
+@media(max-width:760px){.nav-links a{font-size:.8rem;padding:.45rem .35rem}}
 </style>
 <script type="application/ld+json">
 {
@@ -215,7 +236,7 @@ img{max-width:100%}
       ],
       "url": "https://cafetalante.com/blog/team.html#claudia-jimenez-becerril",
       "image": {
-        "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp#imagen"
       },
       "sameAs": [
         "https://linkedin.com/in/claudia-jim%C3%A9nez-becerril-98526246"
@@ -233,8 +254,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png#imagen",
-      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp",
       "caption": "Claudia Jiménez Becerril, directora y fundadora de Café Talante, catando café.",
       "width": 787,
       "height": 855,
@@ -276,7 +297,7 @@ img{max-width:100%}
 </head>
 <body>
 <div id="fb-root"></div><script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v21.0"></script>
-<header><div class="wrap"><img src="../assets/blog/cafe-talante-logotipo-original.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante®</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
+<header class="nav" id="nav"><a class="brand" href="https://cafetalante.com/"><img class="brand-logo" src="../assets/blog/cafe-talante-logotipo-original.png" alt="Logotipo de Café Talante: planta de café con mariposa, en su color original coral rosadito" width="256" height="300"><span class="brand-txt">Café Talante <small>Oaxaca · Café de origen</small></span></a><nav class="nav-links" aria-label="Principal"><a href="https://cafetalante.com/">Inicio</a><a href="https://cafetalante.com/#origenes">Orígenes</a><span class="nav-item" id="sobreItem"><a href="https://cafetalante.com/sobre.html">Sobre</a><button type="button" class="sub-toggle" id="subToggle" aria-expanded="false" aria-haspopup="true" aria-label="Abrir submenú de Sobre">▾</button><span class="submenu" role="menu" aria-label="Submenú de Sobre"><a href="https://cafetalante.com/sobre.html#equipo" role="menuitem"><strong>Team</strong><span>El equipo de Café Talante</span></a><a href="https://cafetalante.com/sobre.html#claudia-jimenez-becerril" role="menuitem"><strong>Claudia Jiménez Becerril</strong><span>Dirección</span></a><a href="https://cafetalante.com/sobre.html#victor-lopez-lopez" role="menuitem"><strong>Víctor López López</strong><span>Catador Q Grader y Tostador</span></a></span></span><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/blog/">Blog</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></header>
 <main class="wrap">
 <nav class="breadcrumb" aria-label="breadcrumb"><ol><li><a href="https://cafetalante.com/">Inicio</a></li><li><a href="https://cafetalante.com/blog/">Blog</a></li><li aria-current="page">¿Ya conoces a los Talante? Clau J. Becerril y Lopez Vic, creadores de Café Talante</li></ol></nav>
 <p><a href="index.html">← Blog</a> · Entrevista</p>
@@ -313,5 +334,10 @@ Estado de la imagen: pendiente-descargar-desde-facebook. Nombre sugerido para la
 <p><a href="index.html">← Todas las notas del blog</a></p>
 </main>
 <footer><div class="wrap"><p>Café Talante® — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
+<script>
+/* Navbar unificado: .scrolled al bajar + submenu Sobre */
+var nav=document.getElementById("nav");function onNav(){nav.classList.toggle("scrolled",window.scrollY>40);}window.addEventListener("scroll",onNav,{passive:true});window.addEventListener("resize",onNav);onNav();
+var sobreItem=document.getElementById("sobreItem"),subToggle=document.getElementById("subToggle");subToggle.addEventListener("click",function(e){e.stopPropagation();var o=sobreItem.classList.toggle("open");subToggle.setAttribute("aria-expanded",o?"true":"false");});sobreItem.querySelectorAll(".submenu a").forEach(function(a){a.addEventListener("click",function(){sobreItem.classList.remove("open");subToggle.setAttribute("aria-expanded","false");});});document.addEventListener("click",function(e){if(!sobreItem.contains(e.target)){sobreItem.classList.remove("open");subToggle.setAttribute("aria-expanded","false");}});
+</script>
 </body>
 </html>

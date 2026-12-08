@@ -3,7 +3,7 @@ name: "Claudia Jiménez Becerril"
 slug: claudia-jimenez-becerril
 cargo: "Dirección"
 jobTitle: "Directora, fundadora y propietaria de Café Talante"
-imagen: ../assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png
+imagen: ../assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp
 knowsAbout:
   - café de especialidad
   - cadena productiva del café

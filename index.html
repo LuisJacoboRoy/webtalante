@@ -149,11 +149,10 @@
         <a href="/sobre.html">Sobre</a><button type="button" class="sub-toggle" id="subToggle" aria-expanded="false" aria-haspopup="true" aria-label="Abrir submenú de Sobre">▾</button>
         <span class="submenu" role="menu" aria-label="Submenú de Sobre">
           <a href="/sobre.html#equipo" role="menuitem"><strong>Team</strong><span>El equipo de Café Talante</span></a>
-          <a href="/sobre.html#claudia-jimenez" role="menuitem"><strong>Claudia Jiménez Becerril</strong><span>Dirección</span></a>
-          <a href="/sobre.html#victor-lopez" role="menuitem"><strong>Víctor López López</strong><span>Catador Q Grader y Tostador</span></a>
+          <a href="/sobre.html#claudia-jimenez-becerril" role="menuitem"><strong>Claudia Jiménez Becerril</strong><span>Dirección</span></a>
+          <a href="/sobre.html#victor-lopez-lopez" role="menuitem"><strong>Víctor López López</strong><span>Catador Q Grader y Tostador</span></a>
         </span>
       </span>
-      <a href="/#barra">Barra</a>
       <a href="/store.html">Tienda</a>
       <a href="/blog/">Blog</a>
       <a href="/contacto.html">Contacto</a>
@@ -175,8 +174,8 @@
         <h1>Café de origen de Oaxaca, tostado con orgullo y servido con <em>Talante</em></h1>
         <p class="hero-sub">Cuatro regiones, un mismo carácter: Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma. Café 100% orgánico, de proceso lavado, de productoras y productores oaxaqueños, en tienda en línea, tienda local y barra de café en el centro de Oaxaca de Juárez.</p>
         <div class="hero-ctas">
-          <a class="btn btn-dorado" href="#tienda">Comprar café de origen</a>
-          <a class="btn btn-borde" href="#barra">Tomar café aquí</a>
+          <a class="btn btn-dorado" href="/store.html">Comprar café de origen</a>
+          <a class="btn btn-borde" href="#contacto">Tomar café aquí</a>
         </div>
         <div class="hero-meta">
           <span><strong>Tienda y barra</strong> · División Ote. 220-A, centro</span>
@@ -201,7 +200,7 @@
           <p>Los cafés oficiales de Café Talante®, todos 100% orgánicos y de proceso lavado. Elige un origen y tu presentación.</p>
         </div>
 
-        <div class="origin-picker" role="tablist" aria-label="Elegir origen de café" id="originPicker"></div>
+        <div class="origin-picker origins-row" role="tablist" aria-label="Elegir origen de café" id="originPicker"></div>
 
         <article class="origin-panel" id="originPanel" aria-live="polite">
           <div class="origin-photo">
@@ -222,10 +221,10 @@
             </dl>
             <div class="price-row">
               <span class="lbl">Presentación · precio oficial</span>
-              <div id="priceBtns" style="display:flex;gap:.5rem;flex-wrap:wrap"></div>
-              <div style="display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin-top:.4rem">
+              <div id="priceBtns" class="price-btns"></div>
+              <div class="price-total">
                 <span class="price-final" id="opPrice">$130 <small>MXN</small></span>
-                <a class="btn btn-dorado" href="#tienda" style="min-height:44px;padding:.6rem 1.2rem">Ver en tienda</a>
+                <a class="btn btn-dorado" href="/store.html" style="min-height:44px;padding:.6rem 1.2rem">Ver en tienda</a>
               </div>
             </div>
           </div>
@@ -283,54 +282,21 @@
               <p class="mk">Nuestra misión</p>
               <blockquote>“Ser un proyecto con Talante ético, que trabaje para garantizar la sostenibilidad productiva, económica y ambiental del Café Oaxaqueño y que, a su vez, aporte al desarrollo integral de las comunidades, al mismo tiempo que le permite al consumidor vivir la experiencia de <em>saborear un pedazo de Oaxaca en cada taza</em>”.</blockquote>
             </div>
-            <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem">
+            <div class="cta-row">
               <a class="btn btn-dorado" href="/sobre.html">Conoce nuestra historia</a>
               <a class="btn btn-borde" href="/sobre.html#equipo">Conoce al equipo</a>
             </div>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- BARRA · SLIDER -->
-    <section class="barra section" id="barra">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="kicker">Para tomar café · Barra móvil</p>
-          <h2>La barra, <em>en casa y en tu evento</em></h2>
-          <p>En el local te esperamos para tomar café en el centro de Oaxaca. Y con la barra móvil, Café Talante llega a tus eventos con el mismo café de origen.</p>
-        </div>
-        <figure class="slider reveal" id="slider" style="margin:0">
-          <div class="slides" id="slides">
-            <figure class="slide" style="margin:0"><img src="/images/cafeprincipal/background.jpg" alt="Taza de café con el isotipo de Café Talante, foto del repo oficial"><figcaption><strong>En taza, recién servido</strong>El café de origen de la casa, servido en el centro de Oaxaca de Juárez.</figcaption></figure>
-            <figure class="slide" style="margin:0"><img src="/images/local/local%20comercial%20(3).webp" alt="Barra del local de Café Talante con su máquina y carta, foto del repo oficial"><figcaption><strong>La barra de la casa</strong>El mostrador de Café Talante en División Ote. 220-A, con la carta de la barra.</figcaption></figure>
-            <figure class="slide" style="margin:0"><img src="/images/local/local%20comercial%20(2).webp" alt="Interior del local de Café Talante con productos de la casa, foto del repo oficial"><figcaption><strong>El expendio por dentro</strong>Productos y accesorios de la casa en la tienda local.</figcaption></figure>
-          </div>
-          <div class="slider-ui">
-            <button type="button" id="prevBtn" aria-label="Foto anterior">←</button>
-            <button type="button" id="nextBtn" aria-label="Foto siguiente">→</button>
-          </div>
-        </figure>
-      </div>
-    </section>
-
-    <!-- TIENDA · TEASER -->
-    <section class="section" id="tienda">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="kicker">Tienda en línea</p>
-          <h2>Nuestros cafés de origen, <em>directo del cafetal a tu taza</em></h2>
-          <p>Los mismos nombres, orígenes y proceso lavado del sitio oficial: cuatro cafés de Oaxaca, cada uno con el carácter de su sierra, y la revista Lo Mejor del Café, disponible para adquirir en la tienda.</p>
-        </div>
-        <div class="tienda-grid" id="tiendaGrid"></div>
-        <div style="display:flex;justify-content:center;margin-top:2rem">
-          <a class="btn btn-dorado" href="/store.html">Ver la tienda completa</a>
-        </div>
-      </div>
+      <figure class="mision-banner reveal">
+        <picture><source srcset="/assets/blog/cafe-talante-cafetal-cafecito-trail.webp" type="image/webp"><img src="/assets/blog/cafe-talante-cafetal-cafecito-trail.jpg" alt="Persona de espaldas entre los cafetos de la Sierra de Oaxaca, con una bolsa tote de Cafecito Trail al hombro, mirando hacia el arroyo del cafetal" width="1024" height="1280" loading="lazy" decoding="async" data-parallax="-0.18"></picture>
+        <figcaption>De las manos que cultivan, a tu taza</figcaption>
+      </figure>
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="faq" style="padding-top:0">
+    <section class="section section--flush-top" id="faq">
       <div class="wrap">
         <div class="sec-head center reveal">
           <p class="kicker">Preguntas frecuentes</p>
@@ -341,6 +307,75 @@
           <details><summary>¿Cuál es el horario?</summary><p>Lunes a viernes de 8:00 a 17:00, sábado de 9:00 a 17:00 y domingo cerrado.</p></details>
           <details><summary>¿Qué orígenes de café venden?</summary><p>Cuatro orígenes de Oaxaca: Sierra Norte Juárez, Mixe, Mazateca y Sur Pluma, todos 100% orgánicos y de proceso lavado.</p></details>
           <details><summary>¿Cuánto cuesta el café?</summary><p>Según la presentación: $130, $230 o $500 MXN, los precios publicados en la tienda oficial.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section section--flush-top" id="testimonios">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Testimonios</p>
+          <h2>Lo que se dice de <em>la casa</em></h2>
+          <p>Por ahora, solo las calificaciones verificadas y publicadas de Café Talante.</p>
+          <p class="g-ratings">Drops.cafe 5.0/5 · Q-Grader 92/100 · <a href="https://drops.cafe/b/cafe-cafe-talante-en-oaxaca" target="_blank" rel="noopener">Drops.cafe ↗</a></p>
+        </div>
+        <div class="gcar reveal" id="gCarousel">
+          <svg class="svg-sprite" width="0" height="0" aria-hidden="true"><defs><symbol id="gLogo" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M6.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l4.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15A11 11 0 0 0 2.18 7.06l4.66 2.84C7.71 7.3 10.14 5.38 12 5.38z"/></symbol></defs></svg>
+          <div class="gcar-view" id="gView">
+            <div class="gcar-track" id="gTrack">
+              <article class="gcard">
+                <div class="gcard-top">
+                  <span class="gavatar" style="--av:#7b5ea7" aria-hidden="true">G</span>
+                  <div class="gcard-id"><strong>Gabbie C.</strong><span>13/12/2025</span></div>
+                  <svg class="glogo" aria-hidden="true"><use href="#gLogo"></use></svg>
+                </div>
+                <div class="gstars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                <p class="gtext">“Delicious socially conscious coffee. If you're visiting Oaxaca the tasting experience is a must.”</p>
+              </article>
+              <article class="gcard">
+                <div class="gcard-top">
+                  <span class="gavatar" style="--av:#c2185b" aria-hidden="true">A</span>
+                  <div class="gcard-id"><strong>Andrea Gutierrez</strong><span>02/12/2025</span></div>
+                  <svg class="glogo" aria-hidden="true"><use href="#gLogo"></use></svg>
+                </div>
+                <div class="gstars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                <p class="gtext">“Amazing coffee! And the owners are very sweet. An overall great experience.”</p>
+              </article>
+              <article class="gcard">
+                <div class="gcard-top">
+                  <span class="gavatar" style="--av:#1565c0" aria-hidden="true">R</span>
+                  <div class="gcard-id"><strong>Richard Pikey</strong><span>28/11/2025</span></div>
+                  <svg class="glogo" aria-hidden="true"><use href="#gLogo"></use></svg>
+                </div>
+                <div class="gstars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                <p class="gtext">“We visited on a Wednesday as part of a Mario.come.Oaxaca tour, and the couple who run this place are simply fantastic. They're passionate teachers of their craft and take pride in doing things the right way-not the easy way. Our experience was nothing short of amazing. Don't miss the espresso tonic-it's incredibly refreshing on a hot day!”</p>
+              </article>
+              <article class="gcard">
+                <div class="gcard-top">
+                  <span class="gavatar" style="--av:#2e7d32" aria-hidden="true">V</span>
+                  <div class="gcard-id"><strong>Valeria Alvarado</strong><span>07/11/2025</span></div>
+                  <svg class="glogo" aria-hidden="true"><use href="#gLogo"></use></svg>
+                </div>
+                <div class="gstars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                <p class="gtext">“Una experiencia muy unica. Lo recomiendo a todos. Había hecho coffee tasting antes, pero esta fue la mas personalizada y divertida. Igual el cafe estaba muy rico.”</p>
+              </article>
+              <article class="gcard">
+                <div class="gcard-top">
+                  <span class="gavatar" style="--av:#e37400" aria-hidden="true">E</span>
+                  <div class="gcard-id"><strong>Erik Gentile</strong><span>26/10/2025</span></div>
+                  <svg class="glogo" aria-hidden="true"><use href="#gLogo"></use></svg>
+                </div>
+                <div class="gstars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+                <p class="gtext">“Cafe Talante makes some of the best espressos I've ever had. Not only do they make and sell amazing coffee, they are also spearheading the third wave coffee movement in Oaxaca. They work directly with local Oaxacan coffee farmers to develop sustainable farming practices to yield higher quality coffee and educate farmers on how to roast coffee themselves, so the farmers can make a better income. Talante also offers fun and educational coffee tasting classes for tourists and locals. I highly recommend visiting them for either an espresso or a tasting class!”</p>
+              </article>
+            </div>
+          </div>
+          <div class="gcar-ui">
+            <button type="button" id="gPrev" aria-label="Reseña anterior">←</button>
+            <div class="gcar-dots" id="gDots"></div>
+            <button type="button" id="gNext" aria-label="Reseña siguiente">→</button>
+          </div>
         </div>
       </div>
     </section>
@@ -359,7 +394,7 @@
             <div class="dato"><span>Horario</span><strong>Lunes a viernes · 8:00–17:00 &nbsp;|&nbsp; Sábado · 9:00–17:00 &nbsp;|&nbsp; Domingo · Cerrado</strong></div>
             <div class="dato"><span>Teléfono</span><a href="tel:+529514099288">+52 951 409 9288</a></div>
             <div class="dato"><span>Correo</span><a href="mailto:contacto@cafetalante.com">contacto@cafetalante.com</a></div>
-            <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem">
+            <div class="cta-row">
               <a class="btn btn-dorado" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+Talante+Divisi%C3%B3n+Ote.+220-A+Oaxaca+de+Ju%C3%A1rez" target="_blank" rel="noopener">Cómo llegar</a>
               <a class="btn btn-borde" href="https://wa.me/529514099288?text=Hola%2C%20quiero%20contactar%20a%20Caf%C3%A9%20Talante" target="_blank" rel="noopener">WhatsApp</a>
               <a class="btn btn-borde" href="/contacto.html">Más formas de contacto</a>
@@ -383,7 +418,6 @@
         <a href="/#origenes">Orígenes</a>
         <a href="/sobre.html">Sobre Café Talante</a>
         <a href="/sobre.html#equipo">Team · Equipo</a>
-        <a href="/#barra">Barra y barra móvil</a>
         <a href="/store.html">Tienda</a>
         <a href="/blog/">Blog</a>
         <a href="/contacto.html">Contacto</a>

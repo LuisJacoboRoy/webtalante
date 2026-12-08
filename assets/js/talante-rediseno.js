@@ -137,7 +137,6 @@
   }
   window.addEventListener("scroll", revealCheck, {passive:true});
   revealCheck();
-  setTimeout(function(){ revealEls.forEach(function(el){ el.classList.add("in"); }); }, 1600);
 
   /* ---------- Parallax: capas con velocidades distintas, reversa y zoom en hero ---------- */
   var pEls = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
@@ -219,6 +218,59 @@
     touchX = null;
   }, {passive:true});
   start();
+  }
+
+  /* ---------- Testimonios: carrusel estilo Google, auto-avance a la izquierda ---------- */
+  var gTrack = document.getElementById("gTrack");
+  if(gTrack){
+  var gDotsBox = document.getElementById("gDots");
+  var gCards = gTrack.children.length;
+  var gIdx = 0, gTimer = null;
+  function gVisible(){
+    if(window.innerWidth <= 640) return 1;
+    if(window.innerWidth <= 1020) return 2;
+    return 3;
+  }
+  function gMax(){ return Math.max(0, gCards - gVisible()); }
+  function gStep(){
+    if(gCards < 2) return 0;
+    var r0 = gTrack.children[0].getBoundingClientRect();
+    var r1 = gTrack.children[1].getBoundingClientRect();
+    return r1.left - r0.left;
+  }
+  function gBuildDots(){
+    gDotsBox.innerHTML = "";
+    for(var i = 0; i <= gMax(); i++){
+      (function(n){
+        var d = document.createElement("button");
+        d.type = "button";
+        d.setAttribute("aria-label", "Ir a la posición " + (n + 1) + " del carrusel de testimonios");
+        if(n === gIdx) d.className = "on";
+        d.addEventListener("click", function(){ gGo(n); gRestart(); });
+        gDotsBox.appendChild(d);
+      })(i);
+    }
+  }
+  function gGo(i){
+    var m = gMax();
+    gIdx = ((i % (m + 1)) + m + 1) % (m + 1);
+    gTrack.style.transform = "translateX(-" + (gIdx * gStep()) + "px)";
+    Array.prototype.forEach.call(gDotsBox.children, function(d, j){ d.classList.toggle("on", j === gIdx); });
+  }
+  function gStart(){ if(reduce || gTimer) return; gTimer = setInterval(function(){ gGo(gIdx + 1); }, 4200); }
+  function gStop(){ if(gTimer) clearInterval(gTimer); gTimer = null; }
+  function gRestart(){ gStop(); gStart(); }
+  document.getElementById("gPrev").addEventListener("click", function(){ gGo(gIdx - 1); gRestart(); });
+  document.getElementById("gNext").addEventListener("click", function(){ gGo(gIdx + 1); gRestart(); });
+  var gCar = document.getElementById("gCarousel");
+  gCar.addEventListener("mouseenter", gStop);
+  gCar.addEventListener("mouseleave", gStart);
+  gCar.addEventListener("touchstart", gStop, {passive:true});
+  gCar.addEventListener("touchend", function(){ setTimeout(gStart, 2500); }, {passive:true});
+  window.addEventListener("resize", function(){ gBuildDots(); gGo(gIdx); });
+  gBuildDots();
+  gGo(0);
+  gStart();
   }
 
   /* ---------- Aviso de privacidad: el enlace del pie sigue siendo legal.html ---------- */

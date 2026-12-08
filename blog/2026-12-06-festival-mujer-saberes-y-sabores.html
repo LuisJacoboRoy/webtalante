@@ -37,6 +37,53 @@ img{max-width:100%}
 @media(max-width:640px){.wrap{width:94%}}
 @media print{header,footer,.social,.comentarios,nav{display:none!important}body{background:#fff;color:#000}.wrap{width:100%;max-width:none}}
 .breadcrumb{margin:0 0 1rem;padding:.5rem 0;font-size:.9rem}.breadcrumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.breadcrumb li+li::before{content:"›";margin-right:.35rem;opacity:.6}.breadcrumb a{color:#c9a86a;text-decoration:none}.breadcrumb [aria-current="page"]{opacity:.85}
+
+/* Navbar unificado con el index: negro+crema, serif, una linea, submenu Sobre/Team */
+.nav{position:sticky;top:0;z-index:55;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem;padding:.7rem 4%;background:rgba(13,11,9,.94);border-bottom:1px solid #3a3128}
+.nav.scrolled{background:rgba(13,11,9,.98);box-shadow:0 .4rem 1.2rem rgba(0,0,0,.4)}
+.brand{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:1.28rem;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:.6rem;color:#f2e8d5}
+.brand small{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#c9a86a}
+.brand-logo{height:2.875rem;width:auto}
+.brand-txt{display:flex;align-items:baseline;gap:.55rem;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:.15rem;flex-wrap:nowrap;white-space:nowrap}
+.nav-links a{margin:0;text-decoration:none;font-size:.86rem;font-weight:600;padding:.5rem .55rem;border-radius:8px;display:inline-flex;align-items:center;letter-spacing:.03em;color:#f2e8d5}
+.nav-links a:hover{background:rgba(242,232,213,.06);color:#c9a86a}
+.nav-item{position:relative;display:inline-flex;align-items:center}
+.sub-toggle{min-height:40px;width:1.6rem;border:0;background:transparent;color:#f2e8d5;font-size:.72rem;padding:0;display:grid;place-items:center;border-radius:8px;cursor:pointer;font-family:Georgia,'Times New Roman',serif}
+.sub-toggle:hover{color:#c9a86a}
+.submenu{position:absolute;top:calc(100% + .45rem);left:50%;transform:translate(-50%,0);min-width:13.5rem;background:rgba(20,16,11,.98);border:1px solid #3a3128;border-radius:14px;padding:.45rem;display:none;gap:.15rem;box-shadow:0 1.2rem 2.6rem rgba(0,0,0,.55);z-index:75}
+.nav-item:hover .submenu,.nav-item:focus-within .submenu,.nav-item.open .submenu{display:grid}
+.submenu a{display:flex !important;flex-direction:column;align-items:flex-start !important;gap:.1rem;padding:.6rem .75rem !important;border-radius:10px}
+.submenu a strong{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:.98rem;letter-spacing:.04em}
+.submenu a span{font-size:.74rem;opacity:.75;font-weight:600;letter-spacing:.03em}
+@media(max-width:1024px){.brand small{display:none}}
+@media(max-width:760px){.nav-links a{font-size:.8rem;padding:.45rem .35rem}}
+
+/* Efectos: mismo sistema que el index — .reveal, heroUp, parallax (spec efectos-port-spec.md) */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-delay="1"]{transition-delay:.1s}.reveal[data-delay="2"]{transition-delay:.2s}.reveal[data-delay="3"]{transition-delay:.3s}
+@keyframes heroUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero h1,.hero p.lead,.hero .meta{animation:heroUp cubic-bezier(.2,.7,.2,1) both;will-change:opacity,transform}
+.hero h1{animation-duration:.85s;animation-delay:.28s}
+.hero p.lead{animation-duration:.8s;animation-delay:.42s}
+.hero .meta{animation-duration:.9s;animation-delay:.56s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  .reveal{opacity:1;transform:none}
+  .hero h1,.hero p.lead,.hero .meta{animation:none;opacity:1;transform:none}
+}
+
+/* Galeria de fotos reales de una nota (Festival Mujer): retratos 3:4, sin ampliar la foto pequena */
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:.8rem}
+.galeria figure{margin:0;aspect-ratio:3/4;overflow:hidden;background:#000}
+.galeria picture{display:block;width:100%;height:100%}
+.galeria img{display:block;width:100%;height:100%;object-fit:cover}
+.galeria figure.pequena{aspect-ratio:auto;overflow:visible;background:transparent;justify-self:start}
+.galeria figure.pequena picture{width:auto;height:auto}
+.galeria figure.pequena img{width:auto;height:auto;max-width:min(100%,330px);object-fit:contain}
+.credito{font-size:.92rem;opacity:.85}
 </style>
 <script type="application/ld+json">
 {
@@ -115,7 +162,7 @@ img{max-width:100%}
         "@id": "https://cafetalante.com/blog/#blog"
       },
       "primaryImageOfPage": {
-        "@id": "https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.jpg#imagen"
       }
     },
     {
@@ -145,7 +192,7 @@ img{max-width:100%}
       },
       "keywords": "festival mujer saberes y sabores, claudia jiménez becerril, café oaxaqueño, gastronomía oaxaqueña, mujeres productoras, eventos oaxaca",
       "image": {
-        "@id": "https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.jpg#imagen"
       }
     },
     {
@@ -173,11 +220,11 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg#imagen",
-      "contentUrl": "https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg",
-      "caption": "Taza de café de Café Talante.",
-      "width": 1277,
-      "height": 1646,
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.jpg#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.jpg",
+      "caption": "Foto: Café Talante, Festival Mujer 2026-12-06.",
+      "width": 900,
+      "height": 1200,
       "inLanguage": "es-MX"
     },
     {
@@ -214,7 +261,7 @@ img{max-width:100%}
       ],
       "url": "https://cafetalante.com/blog/team.html#claudia-jimenez-becerril",
       "image": {
-        "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp#imagen"
       },
       "sameAs": [
         "https://linkedin.com/in/claudia-jim%C3%A9nez-becerril-98526246"
@@ -232,8 +279,8 @@ img{max-width:100%}
     },
     {
       "@type": "ImageObject",
-      "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png#imagen",
-      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png",
+      "@id": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp#imagen",
+      "contentUrl": "https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.webp",
       "caption": "Claudia Jiménez Becerril, directora y fundadora de Café Talante, catando café.",
       "width": 787,
       "height": 855,
@@ -266,7 +313,7 @@ img{max-width:100%}
         "@id": "https://cafetalante.com/blog/team.html#claudia-jimenez-becerril"
       },
       "image": {
-        "@id": "https://cafetalante.com/images/cafeprincipal/tarjetaencafe.jpg#imagen"
+        "@id": "https://cafetalante.com/assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.jpg#imagen"
       },
       "isBasedOn": {
         "@type": "WebPage",
@@ -285,19 +332,28 @@ img{max-width:100%}
 </head>
 <body>
 <div id="fb-root"></div><script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v21.0"></script>
-<header><div class="wrap"><img src="../assets/img/isotipo.png" alt="Logotipo Café Talante"><a href="https://cafetalante.com/" style="text-decoration:none;font-size:1.3rem">Café Talante</a><nav><a href="https://cafetalante.com/">Inicio</a><a href="index.html">Blog</a><a href="productores.html">Productores</a><a href="team.html">Team</a><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></div></header>
+<header class="nav" id="nav"><a class="brand" href="https://cafetalante.com/"><img class="brand-logo" src="../assets/img/isotipo.png" alt="Logotipo de Café Talante: planta de café con mariposa, en su color original coral rosadito" width="256" height="300"><span class="brand-txt">Café Talante <small>Oaxaca · Café de origen</small></span></a><nav class="nav-links" aria-label="Principal"><a href="https://cafetalante.com/">Inicio</a><a href="https://cafetalante.com/#origenes">Orígenes</a><span class="nav-item" id="sobreItem"><a href="https://cafetalante.com/sobre.html">Sobre</a><button type="button" class="sub-toggle" id="subToggle" aria-expanded="false" aria-haspopup="true" aria-label="Abrir submenú de Sobre">▾</button><span class="submenu" role="menu" aria-label="Submenú de Sobre"><a href="https://cafetalante.com/sobre.html#equipo" role="menuitem"><strong>Team</strong><span>El equipo de Café Talante</span></a><a href="https://cafetalante.com/sobre.html#claudia-jimenez-becerril" role="menuitem"><strong>Claudia Jiménez Becerril</strong><span>Dirección</span></a><a href="https://cafetalante.com/sobre.html#victor-lopez-lopez" role="menuitem"><strong>Víctor López López</strong><span>Catador Q Grader y Tostador</span></a></span></span><a href="https://cafetalante.com/store.html">Tienda</a><a href="https://cafetalante.com/blog/">Blog</a><a href="https://cafetalante.com/contacto.html">Contacto</a></nav></header>
 <main class="wrap">
 <nav class="breadcrumb" aria-label="breadcrumb"><ol><li><a href="https://cafetalante.com/">Inicio</a></li><li><a href="https://cafetalante.com/blog/">Blog</a></li><li aria-current="page">Festival Mujer: Saberes y Sabores, 2.ª edición, con Claudia Jiménez de Café Talante</li></ol></nav>
+<div class="hero reveal">
 <p><a href="index.html">← Blog</a> · Evento celebrado</p>
 <h1>Festival Mujer: Saberes y Sabores, 2.ª edición, con Claudia Jiménez de Café Talante</h1>
-<p><time datetime="2026-12-06T13:00:00-06:00">2026-12-06</time> · Autor: Café Talante · Fecha original de publicación conservada</p>
+<p class="meta"><time datetime="2026-12-06T13:00:00-06:00">2026-12-06</time> · Autor: Café Talante · Fecha original de publicación conservada</p>
 <p><span class="tag">festival mujer saberes y sabores</span><span class="tag">claudia jiménez becerril</span><span class="tag">café oaxaqueño</span><span class="tag">gastronomía oaxaqueña</span><span class="tag">mujeres productoras</span><span class="tag">eventos oaxaca</span></p>
-<figure><img src="../images/cafeprincipal/tarjetaencafe.jpg" alt="Festival Mujer: Saberes y Sabores, 2.ª edición, con Claudia Jiménez de Café Talante"><figcaption>Imagen relacionada: taza de café de Café Talante. La foto original del festival está pendiente.</figcaption></figure>
+</div>
+<div class="galeria">
+<figure class="reveal"><picture><source srcset="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.webp" type="image/webp"><img src="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-01.jpg" alt="Claudia Jiménez sirviendo café en la cata del Festival Mujer y Víctor López con café helado" loading="lazy" decoding="async" width="900" height="1200" data-parallax="0.06"></picture></figure>
+<figure class="reveal"><picture><source srcset="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-02.webp" type="image/webp"><img src="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-02.jpg" alt="Víctor López en el tostador, Claudia Jiménez en la barra del Festival Mujer y Víctor y Claudia en el jardín con las asistentes" loading="lazy" decoding="async" width="900" height="1200" data-parallax="0.06"></picture></figure>
+<figure class="reveal"><picture><source srcset="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-03.webp" type="image/webp"><img src="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-03.jpg" alt="Foto grupal en el jardín del Festival Mujer, con arco de ladrillo; varias asistentes con bolsas de café" loading="lazy" decoding="async" width="960" height="1200" data-parallax="0.06"></picture></figure>
+<figure class="reveal"><picture><source srcset="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-04.webp" type="image/webp"><img src="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-04.jpg" alt="Mesa de cata al aire libre en el Festival Mujer, mujeres catando con cempasúchil" loading="lazy" decoding="async" width="959" height="1200" data-parallax="0.06"></picture></figure>
+<figure class="pequena reveal"><picture><source srcset="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-05.webp" type="image/webp"><img src="../assets/blog/cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06-05.jpg" alt="Víctor López sirviendo café en la mesa de cata del Festival Mujer" loading="lazy" decoding="async" width="330" height="412"></picture></figure>
+</div>
+<p class="credito">Foto: Café Talante, Festival Mujer 2026-12-06</p>
 <p>El Festival Mujer: Saberes y Sabores celebró su segunda edición el domingo 6 de diciembre de 2026 en el restaurante Embarcadero, en la colonia Reforma de Oaxaca, con doce proyectos encabezados por mujeres de la gastronomía oaxaqueña.</p><p>Claudia Jiménez, de Café Talante, llevó su propuesta cafetera al encuentro: el café como ritual y encuentro, con los perfiles de las sierras de Oaxaca. La experiencia incluyó cinco platos salados, un postre, café, michelada, cerveza artesanal y tres variedades de mezcal, además de música en vivo.</p><p>Los boletos costaron $950 MXN y estuvieron a la venta en Café Talante y en Embarcadero. La preventa de $800 MXN terminó el 25 de noviembre de 2026.</p><p>El año 2026 quedó confirmado por <a href="https://lechecontuna.com/2026/11/18/el-placer-de-lo-inesperado-con-firma-de-mujer/">Leche con Tuna, el 18 de noviembre de 2026</a>: la cita fue el 6 de diciembre en Embarcadero y Claudia participó con Café Talante.</p>
 
 <div class="fuente"><strong>Fuente original:</strong> NVI Noticias — publicación del 2026-12-06.<br>
 <a href="https://www.nvinoticias.com/viaje/gastronomia/el-talento-femenino-toma-la-cocina-oaxaca-celebrara-la-segunda-edicion-del-festival-mujer-saberes-y/196203">Ver la publicación original en Facebook</a><br>
-Estado de la imagen: relacionada. Nombre sugerido para la foto original: cafe-talante-festival-mujer-saberes-y-sabores-2026-12-06.jpg.</div>
+Estado de las fotos: reales, del Festival Mujer 2026-12-06 (Café Talante).</div>
 <section class="social" aria-label="Compartir esta nota">
 <h2>Comparte esta nota</h2>
 <div class="fb-like" data-href="https://cafetalante.com/blog/2026-12-06-festival-mujer-saberes-y-sabores.html" data-width="" data-layout="standard" data-action="like" data-size="large" data-share="true"></div>
@@ -320,6 +376,67 @@ Estado de la imagen: relacionada. Nombre sugerido para la foto original: cafe-ta
 </section>
 <p><a href="index.html">← Todas las notas del blog</a></p>
 </main>
-<footer><div class="wrap"><p>Café Talante — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
+<footer class="reveal"><div class="wrap"><p>Café Talante — División Ote. 220-A, Santa María del Marquesado, centro, 68030 Oaxaca de Juárez, Oax., México. Tel/WhatsApp +52 951 409 9288 · contacto@cafetalante.com · Horario: lunes a viernes 8:00–17:00, sábado 9:00–17:00, domingo cerrado.</p><p><a href="https://cafetalante.com/legal.html">Aviso legal</a> · <a href="index.html">Blog</a> · <a href="../admin/">/admin</a></p></div></footer>
+<script>
+/* Navbar unificado + efectos: mismo sistema que el index (reveal + IntersectionObserver + revealCheck, parallax) */
+var nav=document.getElementById("nav");function onNav(){nav.classList.toggle("scrolled",window.scrollY>40);}window.addEventListener("scroll",onNav,{passive:true});window.addEventListener("resize",onNav);onNav();
+var sobreItem=document.getElementById("sobreItem"),subToggle=document.getElementById("subToggle");subToggle.addEventListener("click",function(e){e.stopPropagation();var o=sobreItem.classList.toggle("open");subToggle.setAttribute("aria-expanded",o?"true":"false");});sobreItem.querySelectorAll(".submenu a").forEach(function(a){a.addEventListener("click",function(){sobreItem.classList.remove("open");subToggle.setAttribute("aria-expanded","false");});});document.addEventListener("click",function(e){if(!sobreItem.contains(e.target)){sobreItem.classList.remove("open");subToggle.setAttribute("aria-expanded","false");}});
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var revealEls=[];
+var io=null;
+if("IntersectionObserver" in window){
+  io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});
+  },{threshold:.08,rootMargin:"0px 0px -6% 0px"});
+}
+function revealCheck(){
+  var vh=window.innerHeight;
+  revealEls.forEach(function(el){
+    if(el.classList.contains("in"))return;
+    var r=el.getBoundingClientRect();
+    if(r.top<vh*0.94&&r.bottom>0)el.classList.add("in");
+  });
+}
+function observeReveals(scope){
+  var els=(scope||document).querySelectorAll(".reveal");
+  for(var i=0;i<els.length;i++){
+    var el=els[i];
+    if(el.__revealObserved)continue;
+    el.__revealObserved=true;
+    revealEls.push(el);
+    if(io)io.observe(el);
+  }
+  revealCheck();
+}
+window.addEventListener("scroll",revealCheck,{passive:true});
+observeReveals(document);
+var pEls=[];
+function collectParallax(scope){
+  var els=(scope||document).querySelectorAll("[data-parallax]");
+  for(var i=0;i<els.length;i++){
+    var el=els[i];
+    if(el.__parallaxSeen)continue;
+    el.__parallaxSeen=true;
+    pEls.push(el);
+  }
+}
+var ticking=false;
+function parallax(){
+  ticking=false;
+  if(reduce)return;
+  var vh=window.innerHeight;
+  pEls.forEach(function(el){
+    var r=el.parentElement.getBoundingClientRect();
+    if(r.bottom<-100||r.top>vh+100)return;
+    var speed=parseFloat(el.getAttribute("data-parallax"))||0.06;
+    var prog=(r.top+r.height/2-vh/2)*speed;
+    el.style.transform="translateY("+(-prog)+"px) scale(1.12)";
+  });
+}
+window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(parallax);}}, {passive:true});
+window.addEventListener("resize",parallax);
+collectParallax(document);
+parallax();
+</script>
 </body>
 </html>
