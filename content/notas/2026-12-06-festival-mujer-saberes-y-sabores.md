@@ -24,15 +24,15 @@ evento:
   offers:
     price: 950
     priceCurrency: MXN
-    description: "Boleto $950 MXN. Preventa $800 MXN hasta el 25 de noviembre de 2026 (terminada). Boletos en Café Talante y en Embarcadero."
+    description: "Boleto $950 MXN (precio del evento ya celebrado; venta terminada). Preventa $800 MXN hasta el 25 de noviembre de 2026 (terminada)."
 ---
 
-El Festival Mujer: Saberes y Sabores celebra su segunda edición el 6 de diciembre en el restaurante Embarcadero, en la colonia Reforma de Oaxaca, con doce proyectos encabezados por mujeres de la gastronomía oaxaqueña.
+El Festival Mujer: Saberes y Sabores celebró su segunda edición el domingo 6 de diciembre de 2026 en el restaurante Embarcadero, en la colonia Reforma de Oaxaca, con doce proyectos encabezados por mujeres de la gastronomía oaxaqueña.
 
-Claudia Jiménez, de Café Talante, lleva su propuesta cafetera al encuentro: el café como ritual y encuentro, con los perfiles de las sierras de Oaxaca. La experiencia incluye cinco platos salados, un postre, café, michelada, cerveza artesanal y tres variedades de mezcal, además de música en vivo.
+Claudia Jiménez, de Café Talante, llevó su propuesta cafetera al encuentro: el café como ritual y encuentro, con los perfiles de las sierras de Oaxaca. La experiencia incluyó cinco platos salados, un postre, café, michelada, cerveza artesanal y tres variedades de mezcal, además de música en vivo.
 
-Los boletos cuestan $950 MXN y están a la venta en Café Talante y en Embarcadero. La preventa de $800 MXN terminó el 25 de noviembre de 2026.
+Los boletos costaron $950 MXN y estuvieron a la venta en Café Talante y en Embarcadero. La preventa de $800 MXN terminó el 25 de noviembre de 2026.
 
-El año 2026 quedó confirmado por Leche con Tuna el 18 de noviembre de 2026: la cita es el 6 de diciembre en Embarcadero y Claudia participa con Café Talante.
+El año 2026 quedó confirmado por Leche con Tuna el 18 de noviembre de 2026: la cita fue el 6 de diciembre en Embarcadero y Claudia participó con Café Talante.
 
 Fuentes: [NVI Noticias](https://www.nvinoticias.com/viaje/gastronomia/el-talento-femenino-toma-la-cocina-oaxaca-celebrara-la-segunda-edicion-del-festival-mujer-saberes-y/196203) · [Leche con Tuna](https://lechecontuna.com/2026/11/18/el-placer-de-lo-inesperado-con-firma-de-mujer/)
