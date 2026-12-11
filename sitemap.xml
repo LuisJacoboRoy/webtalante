@@ -218,4 +218,21 @@
       <image:title>Claudia Jiménez Becerril catando café</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://cafetalante.com/equipo/claudia-jimenez-becerril.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cafetalante.com/assets/blog/cafe-talante-claudia-jimenez-becerril-catando.png</image:loc>
+      <image:caption>Claudia Jiménez Becerril, directora y cofundadora de Café Talante, catando café.</image:caption>
+      <image:title>Claudia Jiménez Becerril catando café</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cafetalante.com/equipo/victor-lopez-lopez.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
